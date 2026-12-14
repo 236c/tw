@@ -17,29 +17,37 @@
     <style>
         /* ================= 佈景主題定義 ================= */
         :root {
-            --bg-body: #f8fafc;
-            --bg-surface: #ffffff;
-            --bg-header: #f1f5f9; 
-            --border-color: #cbd5e1; 
-            --text-main: #0f172a; 
-            --text-muted: #334155; 
+            --bg-body: #eef2f6;
+            --bg-surface: #fbfcfe;
+            --bg-header: #e6ecf3;
+            --bg-hover: #edf2f8;
+            --border-color: #cbd5e1;
+            --text-main: #0f172a;
+            --text-muted: #475569;
             --primary-color: #2563eb;
-            --today-bg: #eff6ff;
-            --weekend-sat: #059669; 
-            --weekend-sun: #dc2626; 
-            --weekend-sat-bg: rgba(5, 150, 105, 0.035); 
-            --weekend-sun-bg: rgba(220, 38, 38, 0.035); 
-            --chip-shadow: rgba(0,0,0,0.08);
-            --lunar-highlight-bg: #eff6ff;
-            --lunar-highlight-text: #1d4ed8;
+            --primary-dark: #1d4ed8;
+            --primary-soft: #e8f0fe;
+            --primary-ring: rgba(37, 99, 235, 0.26);
+            --today-bg: #eef4ff;
+            --weekend-sat: #047857;
+            --weekend-sun: #b91c1c;
+            --weekend-sat-bg: rgba(4, 120, 87, 0.04);
+            --weekend-sun-bg: rgba(185, 28, 28, 0.04);
+            --chip-shadow: rgba(15, 23, 42, 0.08);
+            --lunar-highlight-bg: #e0ebff;
+            --lunar-highlight-text: #1e40af;
+            --lunar-highlight-border: #bfdbfe;
 
-            --holiday-text: #dc2626;
-            --holiday-streak-border: #ef4444;
-            --holiday-banner-bg: linear-gradient(135deg, #fee2e2 0%, #ffedd5 100%);
-            --holiday-banner-border: #fca5a5;
-            --holiday-banner-text: #b91c1c;
+            --holiday-text: #b91c1c;
+            --holiday-streak-border: #dc2626;
+            --holiday-banner-bg: linear-gradient(135deg, #fde8e8 0%, #fef0e6 100%);
+            --holiday-banner-border: #f5b5b5;
+            --holiday-banner-text: #991b1b;
+            --holiday-badge-bg: #fde8e8;
+            --holiday-badge-border: #f5b5b5;
+            --holiday-badge-text: #b91c1c;
 
-            --modal-lunar-bg: #f8fafc;
+            --modal-lunar-bg: #f3f6fa;
             --modal-lunar-border: #cbd5e1;
             --modal-lunar-text: #0f172a;
             --modal-lunar-yi-title: #15803d;
@@ -49,205 +57,230 @@
         }
 
         body.theme-dark {
-            --bg-body: #0f172a;
-            --bg-surface: #1e293b;
-            --bg-header: #0b1120;
-            --border-color: #475569;
-            --text-main: #ffffff; 
-            --text-muted: #e2e8f0; 
+            --bg-body: #0c1220;
+            --bg-surface: #161f30;
+            --bg-header: #111827;
+            --bg-hover: #1f2b40;
+            --border-color: #334155;
+            --text-main: #f1f5f9;
+            --text-muted: #cbd5e1;
             --primary-color: #38bdf8;
-            --today-bg: #172554;
+            --primary-dark: #0284c7;
+            --primary-soft: rgba(56, 189, 248, 0.16);
+            --primary-ring: rgba(56, 189, 248, 0.34);
+            --today-bg: #17253d;
             --weekend-sat: #4ade80;
             --weekend-sun: #f87171;
-            --weekend-sat-bg: rgba(74, 222, 128, 0.08);
-            --weekend-sun-bg: rgba(248, 113, 113, 0.08);
-            --chip-shadow: rgba(0,0,0,0.4);
-            --lunar-highlight-bg: rgba(56, 189, 248, 0.2);
+            --weekend-sat-bg: rgba(74, 222, 128, 0.07);
+            --weekend-sun-bg: rgba(248, 113, 113, 0.07);
+            --chip-shadow: rgba(0, 0, 0, 0.42);
+            --lunar-highlight-bg: rgba(56, 189, 248, 0.18);
             --lunar-highlight-text: #bae6fd;
+            --lunar-highlight-border: rgba(56, 189, 248, 0.35);
 
-            --holiday-text: #f87171;
+            --holiday-text: #fca5a5;
             --holiday-streak-border: #f87171;
-            --holiday-banner-bg: linear-gradient(135deg, rgba(220, 38, 38, 0.35) 0%, rgba(234, 88, 12, 0.3) 100%);
-            --holiday-banner-border: rgba(248, 113, 113, 0.5);
-            --holiday-banner-text: #fecaca;
+            --holiday-banner-bg: linear-gradient(135deg, rgba(185, 28, 28, 0.36) 0%, rgba(194, 65, 12, 0.28) 100%);
+            --holiday-banner-border: rgba(248, 113, 113, 0.48);
+            --holiday-banner-text: #fee2e2;
+            --holiday-badge-bg: rgba(185, 28, 28, 0.34);
+            --holiday-badge-border: rgba(248, 113, 113, 0.45);
+            --holiday-badge-text: #fecaca;
 
-            --modal-lunar-bg: #1e293b;
-            --modal-lunar-border: #475569;
-            --modal-lunar-text: #ffffff;
+            --modal-lunar-bg: #1c273b;
+            --modal-lunar-border: #3b4b63;
+            --modal-lunar-text: #f1f5f9;
             --modal-lunar-yi-title: #4ade80;
-            --modal-lunar-yi-text: #a7f3d0;
+            --modal-lunar-yi-text: #bbf7d0;
             --modal-lunar-ji-title: #fb7185;
             --modal-lunar-ji-text: #fecdd3;
         }
 
-        body.theme-dark .app-title { color: #ffffff !important; text-shadow: 0 1px 3px rgba(0,0,0,0.5); }
-        body.theme-dark .app-title i.bi-calendar3-range { color: #38bdf8 !important; }
-        body.theme-dark .app-title .edit-title-icon { color: #94a3b8 !important; }
-        body.theme-dark .app-title:hover { background-color: #1e293b; }
-
-        body.theme-dark .text-primary,
-        body.theme-dark #monthYearDisplay .text-primary { color: #7dd3fc !important; font-weight: 800; }
-        body.theme-dark .month-title { color: #ffffff !important; }
-
-        body.theme-dark .nav-segmented-control {
-            background-color: #1e293b;
-            border-color: #475569;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.4);
-        }
-        body.theme-dark .btn-nav-seg { color: #ffffff !important; }
-        body.theme-dark .btn-nav-seg:hover { background: #334155; color: #ffffff !important; }
-        body.theme-dark .btn-nav-seg.btn-nav-today {
-            background: #0f172a;
-            border: 1px solid #38bdf8;
-            color: #ffffff !important;
-            box-shadow: 0 0 10px rgba(56, 189, 248, 0.25);
-        }
-        body.theme-dark .btn-nav-seg.btn-nav-today::before { border-color: #38bdf8 !important; }
-        body.theme-dark .btn-nav-seg.btn-nav-today:hover {
-            background: #172554;
-            color: #ffffff !important;
-            border-color: #7dd3fc;
-        }
-
-        body.theme-dark .btn-custom-outline { color: #ffffff !important; border-color: #475569; background: #1e293b; }
-        body.theme-dark .btn-custom-outline i,
-        body.theme-dark .btn-custom-outline span { color: #ffffff !important; }
-        body.theme-dark .btn-custom-outline:hover { color: #ffffff !important; background: #334155; border-color: #64748b; }
-        body.theme-dark .btn-custom-outline.active-tool {
-            background-color: var(--today-bg);
-            border-color: var(--primary-color) !important;
-            color: var(--primary-color) !important;
-        }
-        body.theme-dark .btn-custom-outline.active-tool i,
-        body.theme-dark .btn-custom-outline.active-tool span { color: #38bdf8 !important; }
-
-        .btn-primary-custom { 
-            background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%) !important;
-            border: 1px solid rgba(255, 255, 255, 0.25) !important; 
-            color: #ffffff !important; 
-            font-weight: 700; 
-            padding: 6px 16px; 
-            font-size: 0.92rem;
-            border-radius: 8px;
-            letter-spacing: 0.5px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-            transition: transform 0.15s ease, box-shadow 0.15s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        .btn-primary-custom:hover { 
-            background: linear-gradient(135deg, #3b82f6 0%, var(--primary-color) 100%) !important;
-            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.5);
-            transform: translateY(-1.5px);
-            color: #ffffff !important;
-        }
-        .btn-primary-custom:active { 
-            transform: translateY(0.5px) scale(0.98); 
-            box-shadow: 0 1px 4px rgba(37, 99, 235, 0.25), inset 0 1px 2px rgba(0, 0, 0, 0.15) !important;
-        }
-
-        body.theme-dark .btn-primary-custom {
-            background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%) !important;
-            border: 1px solid rgba(255, 255, 255, 0.3) !important;
-            color: #ffffff !important;
-            box-shadow: 0 2px 12px rgba(56, 189, 248, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4);
-        }
-        body.theme-dark .btn-primary-custom:hover {
-            background: linear-gradient(135deg, #7dd3fc 0%, #0369a1 100%) !important;
-            box-shadow: 0 4px 18px rgba(56, 189, 248, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.55);
-        }
-
-        body.theme-dark #themeSelector { background-color: #1e293b !important; color: #ffffff !important; border-color: #475569 !important; }
-        body.theme-dark .side-tab-buttons { background: #0b1120; border-color: #475569; }
-        body.theme-dark .side-tab-btn { color: #ffffff !important; }
-        body.theme-dark .side-tab-btn i { color: #ffffff !important; }
-        body.theme-dark .side-tab-btn:hover { background: #334155; color: #ffffff !important; }
-        body.theme-dark .side-tab-btn.active { background-color: #2563eb !important; color: #ffffff !important; }
-
-        body.theme-dark .text-muted, body.theme-dark .side-event-meta { color: #cbd5e1 !important; }
-        body.theme-dark .day-header { color: #f1f5f9; }
-        body.theme-dark .lunar-tag { color: #e2e8f0; }
-        body.theme-dark .memo-collapsed-bar .collapsed-title { color: #ffffff; }
-        body.theme-dark kbd { background-color: #1e293b; color: #ffffff; border-color: #475569; }
-
         body.theme-japanese {
-            --bg-body: #f4f1eb;
-            --bg-surface: #ffffff;
-            --bg-header: #eeebea;
-            --border-color: #d6d3cb;
-            --text-main: #1c1b18;
-            --text-muted: #44423e;
-            --primary-color: #556657;
-            --today-bg: #eaf0eb;
-            --weekend-sat: #445826;
-            --weekend-sun: #7a3c10;
-            --weekend-sat-bg: rgba(85, 107, 47, 0.045);
-            --weekend-sun-bg: rgba(139, 69, 19, 0.045);
-            --chip-shadow: rgba(0,0,0,0.06);
-            --lunar-highlight-bg: #e0e6e1;
-            --lunar-highlight-text: #2f3d31;
-            --modal-lunar-bg: #f8f6f2;
-            --modal-lunar-border: #d6d3cb;
-            --modal-lunar-text: #2f3d31;
-            --modal-lunar-yi-title: #226426;
-            --modal-lunar-yi-text: #2b6c2f;
+            --bg-body: #ece8e0;
+            --bg-surface: #fbfaf7;
+            --bg-header: #e3ded4;
+            --bg-hover: #ebe6dd;
+            --border-color: #cdc7bc;
+            --text-main: #1f1d19;
+            --text-muted: #4d4942;
+            --primary-color: #4a5d4e;
+            --primary-dark: #364539;
+            --primary-soft: #e3eae4;
+            --primary-ring: rgba(74, 93, 78, 0.28);
+            --today-bg: #eaefe9;
+            --weekend-sat: #3f5926;
+            --weekend-sun: #8c3d19;
+            --weekend-sat-bg: rgba(63, 89, 38, 0.045);
+            --weekend-sun-bg: rgba(140, 61, 25, 0.045);
+            --chip-shadow: rgba(31, 29, 25, 0.07);
+            --lunar-highlight-bg: #dde5de;
+            --lunar-highlight-text: #2a3b2e;
+            --lunar-highlight-border: #bcc9be;
+            --modal-lunar-bg: #f5f2ec;
+            --modal-lunar-border: #cdc7bc;
+            --modal-lunar-text: #282520;
+            --modal-lunar-yi-title: #235c2a;
+            --modal-lunar-yi-text: #2c6633;
             --modal-lunar-ji-title: #991b1b;
-            --modal-lunar-ji-text: #991b1b;
+            --modal-lunar-ji-text: #8c2323;
         }
 
         body.theme-sakura {
-            --bg-body: #fff0f5;
-            --bg-surface: #ffffff;
-            --bg-header: #ffe8f0;
-            --border-color: #f7b2ce;
-            --text-main: #382c31;
-            --text-muted: #6b555d;
-            --primary-color: #d95380;
-            --today-bg: #fff0f5;
-            --weekend-sat: #5b791e;
-            --weekend-sun: #c2255c;
-            --weekend-sat-bg: rgba(107, 142, 35, 0.04);
-            --weekend-sun-bg: rgba(214, 51, 108, 0.045);
-            --chip-shadow: rgba(229,115,153,0.15);
-            --lunar-highlight-bg: #ffdbe8;
-            --lunar-highlight-text: #c2255c;
-            --modal-lunar-bg: #fff5f8;
-            --modal-lunar-border: #f7b2ce;
-            --modal-lunar-text: #4c1d2e;
-            --modal-lunar-yi-title: #15803d;
+            --bg-body: #f4ecee;
+            --bg-surface: #fdfafb;
+            --bg-header: #ecdfe3;
+            --bg-hover: #f3e7ea;
+            --border-color: #d9c3ca;
+            --text-main: #2b1d22;
+            --text-muted: #5e474f;
+            --primary-color: #b8426b;
+            --primary-dark: #933053;
+            --primary-soft: #f5e2e8;
+            --primary-ring: rgba(184, 66, 107, 0.26);
+            --today-bg: #f8ebef;
+            --weekend-sat: #4a6b22;
+            --weekend-sun: #b32652;
+            --weekend-sat-bg: rgba(74, 107, 34, 0.04);
+            --weekend-sun-bg: rgba(179, 38, 82, 0.045);
+            --chip-shadow: rgba(94, 52, 66, 0.09);
+            --lunar-highlight-bg: #f3dbe3;
+            --lunar-highlight-text: #8c2348;
+            --lunar-highlight-border: #e3b8c6;
+            --modal-lunar-bg: #f8eff2;
+            --modal-lunar-border: #d9c3ca;
+            --modal-lunar-text: #362028;
+            --modal-lunar-yi-title: #157347;
             --modal-lunar-yi-text: #166534;
-            --modal-lunar-ji-title: #be123c;
-            --modal-lunar-ji-text: #9f1239;
+            --modal-lunar-ji-title: #a81c45;
+            --modal-lunar-ji-text: #911a3d;
         }
 
         body.theme-fresh {
-            --bg-body: #f2f7f4;
-            --bg-surface: #ffffff;
-            --bg-header: #e8f0ec;
-            --border-color: #d1e0d7;
-            --text-main: #1f2f27;
-            --text-muted: #44423e;
-            --primary-color: #278552;
-            --today-bg: #e6f2eb;
-            --weekend-sat: #3d7920;
-            --weekend-sun: #b8473a;
-            --weekend-sat-bg: rgba(74, 140, 42, 0.045);
-            --weekend-sun-bg: rgba(199, 92, 78, 0.045);
-            --chip-shadow: rgba(50, 153, 97, 0.15);
-            --lunar-highlight-bg: #d0edd9;
-            --lunar-highlight-text: #165b35;
-            --modal-lunar-bg: #f3faf5;
-            --modal-lunar-border: #c1decb;
-            --modal-lunar-text: #143823;
-            --modal-lunar-yi-title: #15803d;
+            --bg-body: #e9f0ec;
+            --bg-surface: #fafdfb;
+            --bg-header: #dfeae4;
+            --bg-hover: #e7f0eb;
+            --border-color: #bfd1c7;
+            --text-main: #14261d;
+            --text-muted: #3e5449;
+            --primary-color: #1f7a4c;
+            --primary-dark: #165c38;
+            --primary-soft: #dff0e6;
+            --primary-ring: rgba(31, 122, 76, 0.26);
+            --today-bg: #e7f3ec;
+            --weekend-sat: #2f6f24;
+            --weekend-sun: #b03a2e;
+            --weekend-sat-bg: rgba(47, 111, 36, 0.045);
+            --weekend-sun-bg: rgba(176, 58, 46, 0.045);
+            --chip-shadow: rgba(20, 38, 29, 0.08);
+            --lunar-highlight-bg: #d7ecdf;
+            --lunar-highlight-text: #145332;
+            --lunar-highlight-border: #a7d7ba;
+            --modal-lunar-bg: #eff7f2;
+            --modal-lunar-border: #bfd1c7;
+            --modal-lunar-text: #14261d;
+            --modal-lunar-yi-title: #157347;
             --modal-lunar-yi-text: #166534;
             --modal-lunar-ji-title: #b91c1c;
             --modal-lunar-ji-text: #991b1b;
         }
+
+        body.theme-dark .app-title { color: #f1f5f9 !important; text-shadow: 0 1px 2px rgba(0,0,0,0.45); }
+        body.theme-dark .app-title i.bi-calendar3-range { color: #38bdf8 !important; }
+        body.theme-dark .app-title .edit-title-icon { color: #94a3b8 !important; }
+        body.theme-dark .app-title:hover { background-color: var(--bg-hover); }
+
+        body.theme-dark .text-primary,
+        body.theme-dark #monthYearDisplay .text-primary { color: #7dd3fc !important; font-weight: 700; }
+        body.theme-dark .month-title { color: #f1f5f9 !important; }
+
+        body.theme-dark .nav-segmented-control {
+            background-color: #161f30;
+            border-color: #334155;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+        }
+        body.theme-dark .btn-nav-seg { color: #e2e8f0 !important; }
+        body.theme-dark .btn-nav-seg:hover { background: #263449; color: #ffffff !important; }
+        body.theme-dark .btn-nav-seg.btn-nav-today {
+            background: #0f172a;
+            border: 1px solid #38bdf8;
+            color: #f1f5f9 !important;
+            box-shadow: 0 0 8px rgba(56, 189, 248, 0.2);
+        }
+        body.theme-dark .btn-nav-seg.btn-nav-today::before { border-color: #38bdf8 !important; }
+        body.theme-dark .btn-nav-seg.btn-nav-today:hover {
+            background: #17253d;
+            color: #ffffff !important;
+            border-color: #7dd3fc;
+        }
+
+        body.theme-dark .btn-custom-outline { color: #e2e8f0 !important; border-color: #334155; background: #161f30; }
+        body.theme-dark .btn-custom-outline i,
+        body.theme-dark .btn-custom-outline span { color: #e2e8f0 !important; }
+        body.theme-dark .btn-custom-outline:hover { color: #ffffff !important; background: #263449; border-color: #475569; }
+        body.theme-dark .btn-custom-outline.active-tool {
+            background-color: var(--primary-soft);
+            border-color: var(--primary-color) !important;
+            color: var(--primary-color) !important;
+        }
+        body.theme-dark .btn-custom-outline.active-tool i,
+        body.theme-dark .btn-custom-outline.active-tool span { color: #7dd3fc !important; }
+
+        .btn-primary-custom { 
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important; 
+            color: #ffffff !important; 
+            font-weight: 600; 
+            padding: 6px 16px; 
+            font-size: 0.92rem;
+            border-radius: 8px;
+            letter-spacing: 0.4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            box-shadow: 0 2px 6px var(--primary-ring), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary-custom:hover { 
+            filter: brightness(1.07);
+            box-shadow: 0 4px 12px var(--primary-ring), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transform: translateY(-1px);
+            color: #ffffff !important;
+        }
+        .btn-primary-custom:active { 
+            transform: translateY(0.5px) scale(0.98); 
+            box-shadow: 0 1px 4px var(--primary-ring) !important;
+        }
+
+        body.theme-dark .btn-primary-custom {
+            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%) !important;
+            border: 1px solid rgba(125, 211, 252, 0.35) !important;
+            color: #ffffff !important;
+            box-shadow: 0 2px 10px rgba(2, 132, 199, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+        }
+        body.theme-dark .btn-primary-custom:hover {
+            background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%) !important;
+            box-shadow: 0 4px 14px rgba(14, 165, 233, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        body.theme-dark #themeSelector { background-color: #161f30 !important; color: #f1f5f9 !important; border-color: #334155 !important; }
+        body.theme-dark .side-tab-buttons { background: #0c1220; border-color: #334155; }
+        body.theme-dark .side-tab-btn { color: #cbd5e1 !important; }
+        body.theme-dark .side-tab-btn i { color: #cbd5e1 !important; }
+        body.theme-dark .side-tab-btn:hover { background: #263449; color: #ffffff !important; }
+        body.theme-dark .side-tab-btn.active { background-color: #0284c7 !important; color: #ffffff !important; }
+        body.theme-dark .side-tab-btn.active i { color: #ffffff !important; }
+        body.theme-dark .side-tab-btn.active .badge { color: #0369a1 !important; }
+
+        body.theme-dark .text-muted, body.theme-dark .side-event-meta { color: #cbd5e1 !important; }
+        body.theme-dark .day-header { color: #e2e8f0; }
+        body.theme-dark .lunar-tag { color: #cbd5e1; }
+        body.theme-dark .memo-collapsed-bar .collapsed-title { color: #f1f5f9; }
+        body.theme-dark kbd { background-color: #1c273b; color: #f1f5f9; border-color: #475569; }
 
         /* ================= 核心排版 ================= */
         html, body {
@@ -270,7 +303,10 @@
             background-color: var(--bg-body);
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
             color: var(--text-main);
-            letter-spacing: 0.015em; 
+            letter-spacing: 0.015em;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
             display: flex;
             flex-direction: column;
         }
@@ -284,10 +320,10 @@
             border-bottom: 2px solid var(--border-color);
             font-size: 0.82rem;
             font-family: inherit;
-            font-weight: 800;
+            font-weight: 700;
             padding: 2px 7px;
             border-radius: 5px;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.06);
             display: inline-block;
             white-space: nowrap;
         }
@@ -312,8 +348,8 @@
 
         .app-title { 
             color: var(--primary-color); 
-            font-weight: 800; 
-            font-size: 1.35rem; 
+            font-weight: 700; 
+            font-size: 1.32rem; 
             display: flex; 
             align-items: center; 
             gap: 8px; 
@@ -326,13 +362,13 @@
             border-radius: 8px;
             transition: background-color 0.15s ease;
         }
-        .app-title:hover { background-color: var(--today-bg); }
-        .app-title .edit-title-icon { opacity: 0.45; font-size: 0.95rem; }
+        .app-title:hover { background-color: var(--primary-soft); }
+        .app-title .edit-title-icon { opacity: 0.5; font-size: 0.9rem; }
         .app-title:hover .edit-title-icon { opacity: 1; color: var(--primary-color); }
 
         .month-title { 
-            font-weight: 800; 
-            font-size: 1.38rem; 
+            font-weight: 700; 
+            font-size: 1.35rem; 
             margin: 0; 
             color: var(--text-main); 
             white-space: nowrap; 
@@ -346,7 +382,7 @@
             border: 1px solid var(--border-color);
             border-radius: 9px;
             padding: 3px;
-            box-shadow: 0 1px 3px var(--chip-shadow);
+            box-shadow: 0 1px 2px var(--chip-shadow);
             gap: 3px;
             user-select: none;
         }
@@ -354,7 +390,7 @@
             border: none;
             background: transparent;
             color: var(--text-muted);
-            font-weight: 700;
+            font-weight: 600;
             padding: 4px 10px;
             border-radius: 6px;
             font-size: 0.92rem;
@@ -369,12 +405,12 @@
 
         .btn-nav-seg.btn-nav-today {
             color: var(--text-main) !important;
-            font-weight: 800;
+            font-weight: 700;
             background: var(--bg-surface);
             padding: 4px 14px;
             border-radius: 7px;
             border: 1px solid var(--border-color);
-            letter-spacing: 0.8px;
+            letter-spacing: 0.6px;
             font-size: 0.9rem;
             display: inline-flex;
             align-items: center;
@@ -394,16 +430,16 @@
         .btn-nav-seg.btn-nav-today:hover {
             color: var(--primary-color) !important;
             border-color: var(--primary-color);
-            background: var(--today-bg);
+            background: var(--primary-soft);
         }
 
         .btn-custom-outline {
             border: 1px solid var(--border-color); color: var(--text-main); background: var(--bg-surface);
-            box-shadow: 0 1px 2px var(--chip-shadow); font-weight: 700; padding: 5px 12px; font-size: 0.92rem;
+            box-shadow: 0 1px 2px var(--chip-shadow); font-weight: 600; padding: 5px 12px; font-size: 0.9rem;
         }
-        .btn-custom-outline:hover { background: var(--bg-header); border-color: var(--text-muted); color: var(--text-main); }
+        .btn-custom-outline:hover { background: var(--bg-hover); border-color: var(--text-muted); color: var(--text-main); }
         .btn-custom-outline.active-tool {
-            background-color: var(--today-bg);
+            background-color: var(--primary-soft);
             border-color: var(--primary-color) !important;
             color: var(--primary-color) !important;
         }
@@ -431,7 +467,7 @@
             border-radius: 12px; 
             border: 1px solid var(--border-color); 
             overflow: hidden; 
-            box-shadow: 0 4px 20px var(--chip-shadow); 
+            box-shadow: 0 3px 16px var(--chip-shadow); 
             display: flex; 
             flex-direction: column;
             height: 100%;
@@ -452,12 +488,12 @@
             transform: translateY(0); 
             transition: opacity 0.12s ease;
         }
-        .calendar-transitioning { opacity: 0.3 !important; }
+        .calendar-transitioning { opacity: 0.35 !important; }
 
         .day-header {
-			font-size: 0.96rem; font-weight: 800; color: var(--text-muted); text-align: center; padding: 8px 0;
-			background-color: var(--bg-header); border-bottom: 1px solid var(--border-color); border-right: 1px solid var(--border-color);
-		}
+            font-size: 0.94rem; font-weight: 700; color: var(--text-muted); text-align: center; padding: 8px 0;
+            background-color: var(--bg-header); border-bottom: 1px solid var(--border-color); border-right: 1px solid var(--border-color);
+        }
         .day-header:nth-child(7n) { border-right: none; }
         .day-header.weekend-sat { color: var(--weekend-sat); }
         .day-header.weekend-sun { color: var(--weekend-sun); }
@@ -468,33 +504,46 @@
             height: 100%; 
             min-height: 0;
             overflow: hidden; 
-            padding: 4px 6px; 
+            padding: 5px 6px; 
             cursor: pointer;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
             border-right: 1px solid var(--border-color); 
             border-bottom: 1px solid var(--border-color);
             position: relative; 
             display: flex; 
             flex-direction: column; 
-            gap: 2px; 
+            gap: 3px; 
             min-width: 0; 
             box-sizing: border-box;
+            transition: background-color 0.08s ease;
+        }
+        body.ctrl-key-pressed .day-cell { cursor: copy; }
+        body.ctrl-key-pressed .event-chip,
+        body.ctrl-key-pressed .holiday-streak-banner,
+        body.ctrl-key-pressed .side-event-card { cursor: pointer; }
+        body.ctrl-key-pressed .event-chip:hover,
+        body.ctrl-key-pressed .holiday-streak-banner:hover {
+            outline: 2px solid var(--primary-color);
+            outline-offset: 1px;
         }
         .day-cell.weekend-sat-cell { background-color: var(--weekend-sat-bg); }
         .day-cell.weekend-sun-cell { background-color: var(--weekend-sun-bg); }
         .day-cell:nth-child(7n) { border-right: none; }
-        .day-cell:hover { background-color: var(--bg-header); }
+        .day-cell:hover { background-color: var(--bg-hover); }
 
-        .day-cell.other-month { background-color: var(--bg-body); opacity: 0.55; }
-        .day-cell.other-month.weekend-sat-cell { background-color: var(--weekend-sat-bg); opacity: 0.45; }
-        .day-cell.other-month.weekend-sun-cell { background-color: var(--weekend-sun-bg); opacity: 0.45; }
-        .day-cell.other-month:hover { background-color: var(--bg-header); opacity: 0.85; }
-        .day-cell.other-month .date-number { color: var(--text-muted); font-weight: 600; }
+        .day-cell.other-month { background-color: var(--bg-body); }
+        .day-cell.other-month .date-number { color: var(--text-muted); font-weight: 500; opacity: 0.72; }
+        .day-cell.other-month .lunar-tag { opacity: 0.62; }
+        .day-cell.other-month .events-wrapper { opacity: 0.78; }
+        .day-cell.other-month:hover { background-color: var(--bg-hover); }
 
         .day-cell.holiday-cell,
         .day-cell.holiday-streak-cell {
-            border-top: 3.5px solid var(--holiday-streak-border) !important;
+            border-top: 3px solid var(--holiday-streak-border) !important;
         }
-        .date-number.text-holiday { color: var(--holiday-text) !important; font-weight: 800; }
+        .date-number.text-holiday { color: var(--holiday-text) !important; font-weight: 700; }
 
         .cell-firework-canvas {
             position: absolute !important;
@@ -508,44 +557,49 @@
 
         .holiday-mini-badge {
             font-size: 0.72rem;
-            font-weight: 800;
-            padding: 1px 4px;
+            font-weight: 700;
+            padding: 1px 5px;
             border-radius: 4px;
-            background-color: #fee2e2;
-            color: #dc2626;
-            border: 1px solid #fca5a5;
-            line-height: 1;
+            background-color: var(--holiday-badge-bg);
+            color: var(--holiday-badge-text);
+            border: 1px solid var(--holiday-badge-border);
+            line-height: 1.1;
             display: inline-flex;
             align-items: center;
-        }
-        body.theme-dark .holiday-mini-badge {
-            background-color: rgba(220, 38, 38, 0.3);
-            color: #fca5a5;
-            border-color: rgba(248, 113, 113, 0.4);
         }
 
         .holiday-streak-banner {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 2px 5px;
+            padding: 2px 6px;
             border-radius: 5px;
-            font-size: 0.79rem;
-            font-weight: 800;
-            margin-bottom: 2px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1px;
             background: var(--holiday-banner-bg);
             border: 1px solid var(--holiday-banner-border);
-            border-left: 3.5px solid var(--holiday-streak-border);
+            border-left: 3px solid var(--holiday-streak-border);
             color: var(--holiday-banner-text);
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
             user-select: none;
             cursor: pointer;
-            line-height: 1.25;
+            line-height: 1.3;
             flex-shrink: 0;
             position: relative;
             z-index: 4;
+            touch-action: manipulation;
+            transition: transform 0.06s ease, filter 0.08s ease, box-shadow 0.08s ease;
+        }
+        .holiday-streak-banner:hover {
+            filter: brightness(1.03);
+            box-shadow: 0 2px 6px rgba(185, 28, 28, 0.18);
+        }
+        .holiday-streak-banner:active {
+            transform: scale(0.975);
+            filter: brightness(0.95);
         }
         .streak-icon { margin-right: 3px; font-size: 0.85rem; flex-shrink: 0; }
         .streak-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
@@ -553,26 +607,26 @@
             font-size: 0.7rem; 
             padding: 1px 4px; 
             border-radius: 4px; 
-            background: rgba(220,38,38,0.14); 
-            color: #b91c1c; 
-            font-weight: 900; 
-            margin-left: 3px; 
+            background: rgba(185, 28, 28, 0.12); 
+            color: var(--holiday-banner-text); 
+            font-weight: 700; 
+            margin-left: 4px; 
             flex-shrink: 0; 
         }
         body.theme-dark .streak-count { 
-            background: rgba(254,202,202,0.2); 
-            color: #fecaca; 
+            background: rgba(254, 202, 202, 0.2); 
+            color: #fee2e2; 
         }
 
         .holiday-detail-box {
-            background-color: #fff1f2;
-            border: 1px solid #fecdd3;
+            background-color: #fdf2f2;
+            border: 1px solid #f5c2c7;
             border-left: 4px solid var(--holiday-streak-border);
-            color: #9f1239;
+            color: #842029;
         }
         body.theme-dark .holiday-detail-box {
-            background-color: rgba(225, 29, 72, 0.15);
-            border-color: rgba(244, 63, 94, 0.35);
+            background-color: rgba(185, 28, 28, 0.18);
+            border-color: rgba(248, 113, 113, 0.35);
             border-left: 4px solid var(--holiday-streak-border);
             color: #fecdd3;
         }
@@ -580,87 +634,34 @@
         .day-cell.today .date-number { 
             color: #ffffff !important; 
             background-color: var(--primary-color) !important; 
-            font-weight: 800;
-            width: 27px;
-            height: 27px;
-            font-size: 0.98rem;
+            font-weight: 700;
+            width: 26px;
+            height: 26px;
+            font-size: 0.96rem;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             border-radius: 50%;
             padding: 0;
             margin: 0;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.25); 
+            box-shadow: 0 2px 5px var(--primary-ring); 
         }
         body.theme-dark .day-cell.today .date-number {
-            color: #0f172a !important;
+            color: #0c1220 !important;
             background-color: #38bdf8 !important;
         }
 
+        /* 選取日期格：沉穩柔光邊框（跟隨主題色、無旋轉干擾） */
         .day-cell.selected-day {
             position: relative;
             background-color: var(--today-bg) !important;
             z-index: 6;
-            overflow: hidden !important;
-            border-color: transparent !important;
-            border-top: none !important;
-            box-shadow: 0 0 16px rgba(37, 99, 235, 0.26) !important;
+            box-shadow: inset 0 0 0 2px var(--primary-color), 0 0 12px var(--primary-ring) !important;
         }
 
         .day-cell.selected-day > *:not(.cell-firework-canvas) {
             position: relative;
             z-index: 4;
-        }
-
-        .day-cell.selected-day::before {
-            content: '';
-            position: absolute;
-            top: -65%;
-            left: -65%;
-            width: 230%;
-            height: 230%;
-            background: conic-gradient(
-                from 0deg,
-                transparent 0deg,
-                transparent 220deg,
-                rgba(37, 99, 235, 0.28) 260deg,
-                var(--primary-color) 310deg,
-                #93c5fd 345deg,
-                #ffffff 360deg
-            );
-            animation: rotateSelectedBorderBeam 2.6s linear infinite;
-            z-index: 1;
-            pointer-events: none;
-        }
-
-        .day-cell.selected-day::after {
-            content: '';
-            position: absolute;
-            inset: 2.5px;
-            background-color: var(--today-bg);
-            border-radius: 1px;
-            z-index: 2;
-            pointer-events: none;
-        }
-
-        @keyframes rotateSelectedBorderBeam {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
-
-        body.theme-dark .day-cell.selected-day::before {
-            background: conic-gradient(
-                from 0deg,
-                transparent 0deg,
-                transparent 210deg,
-                rgba(56, 189, 248, 0.25) 250deg,
-                var(--primary-color) 300deg,
-                #bae6fd 340deg,
-                #ffffff 360deg
-            );
-        }
-        body.theme-dark .day-cell.selected-day {
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4) !important;
         }
 
         .day-cell-top {
@@ -676,28 +677,25 @@
         }
 
         .date-number { 
-            font-weight: 800; 
+            font-weight: 700; 
             color: var(--text-main); 
-            font-size: 1.12rem; 
+            font-size: 1.08rem; 
             text-align: left; 
-            padding: 1px 4px;
+            padding: 1px 5px;
             border-radius: 6px;
             letter-spacing: -0.01em;
             cursor: pointer;
+            transition: background-color 0.14s ease, transform 0.14s ease;
         }
         .date-number:hover {
-            background-color: rgba(37, 99, 235, 0.14);
-            transform: scale(1.08);
-        }
-        body.theme-dark .date-number:hover {
-            background-color: rgba(56, 189, 248, 0.22);
+            background-color: var(--primary-soft);
+            transform: scale(1.06);
         }
 
         .lunar-tag {
-            font-size: 0.84rem; 
-            font-weight: 700;
+            font-size: 0.82rem; 
+            font-weight: 600;
             color: var(--text-muted);
-            opacity: 0.92;
             padding: 2px 5px;
             border-radius: 4px;
             white-space: nowrap;
@@ -711,53 +709,60 @@
         .lunar-tag.lunar-highlight {
             color: var(--lunar-highlight-text);
             background-color: var(--lunar-highlight-bg);
-            font-weight: 800;
-            opacity: 1;
-            border: 1px solid rgba(0,0,0,0.08);
+            font-weight: 700;
+            border: 1px solid var(--lunar-highlight-border);
         }
-
-        .day-cell.other-month .lunar-tag { opacity: 0.5; }
 
         .events-wrapper {
             display: flex;
             flex-direction: column;
-            gap: 3px;
+            gap: 4px;
             flex: 1;
             min-height: 0;
-            width: 100%;
+            width: auto;
             overflow-y: auto;
             scrollbar-width: none;
             position: relative;
             z-index: 4;
+            padding: 4px 5px;
+            margin: -2px -5px 0 -5px;
+            box-sizing: border-box;
         }
         .events-wrapper::-webkit-scrollbar { display: none; }
 
         .events-wrapper.multi-items {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 3px 4px;
+            gap: 4px 5px;
             align-content: start;
         }
 
         .event-chip {
-            font-size: 0.94rem; 
-            font-weight: 700 !important; 
-            padding: 3px 6px; 
+            font-size: 0.92rem; 
+            font-weight: 600 !important; 
+            padding: 3px 7px; 
             border-radius: 6px; 
             width: 100%; 
-            border: 1px solid transparent; 
-            letter-spacing: 0.01em; 
-            line-height: 1.34;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+            border: 1px solid rgba(0, 0, 0, 0.08); 
+            letter-spacing: 0.015em; 
+            line-height: 1.38;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); 
             text-align: left;
             min-width: 0;
+            cursor: pointer;
             user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
             flex-shrink: 0;
+            transition: transform 0.06s ease, box-shadow 0.1s ease, filter 0.08s ease;
         }
         .event-chip:hover { 
-            opacity: 0.94; 
-            transform: translateY(-1px); 
-            box-shadow: 0 3px 6px rgba(0,0,0,0.15); 
+            filter: brightness(1.07); 
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2); 
+        }
+        .event-chip:active {
+            transform: scale(0.975);
+            filter: brightness(0.94);
         }
 
         .event-chip.single-event-mode {
@@ -765,13 +770,20 @@
             white-space: pre-wrap !important;
             word-break: break-word !important;
             overflow-wrap: anywhere !important;
-            line-height: 1.38;
-            padding: 4px 6px;
+            line-height: 1.42;
+            padding: 4px 7px;
+            flex: 0 1 auto;
+            min-height: 0;
+            max-height: 100%;
+            overflow-y: auto;
+            scrollbar-width: none;
+            box-sizing: border-box;
         }
+        .event-chip.single-event-mode::-webkit-scrollbar { display: none; }
         .event-chip.single-event-mode .chip-icon {
             display: inline-block;
             margin-right: 4px;
-            font-size: 1.05em;
+            font-size: 1.02em;
             line-height: 1;
             vertical-align: -1px;
         }
@@ -797,7 +809,7 @@
         .event-line .chip-icon { 
             flex-shrink: 0;
             margin-right: 4px;
-            font-size: 1.05em; 
+            font-size: 1.02em; 
             line-height: 1;
             display: inline-flex;
             align-items: center;
@@ -808,13 +820,13 @@
             white-space: nowrap !important;
             overflow: hidden !important;
             text-overflow: ellipsis !important;
-            line-height: 1.34;
+            line-height: 1.36;
         }
 
         .event-chip.mini-grid-item {
             padding: 2px 5px;
             font-size: 0.82rem;
-            font-weight: 700 !important;
+            font-weight: 600 !important;
             border-radius: 5px;
             display: flex;
             align-items: center;
@@ -826,7 +838,7 @@
         }
         .event-chip.mini-grid-item .chip-icon {
             flex-shrink: 0;
-            font-size: 0.95em;
+            font-size: 0.94em;
             line-height: 1;
             display: inline-flex;
             align-items: center;
@@ -837,18 +849,36 @@
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
-            line-height: 1.2;
+            line-height: 1.25;
         }
 
+        /* 重要行程特效：左側琥珀金柔光重點條 + 細緻內光澤（不遮蓋文字） */
         .event-chip.highlight-border {
-            border: 1.5px solid rgba(255, 255, 255, 0.6) !important; position: relative; z-index: 5; box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+            position: relative;
+            z-index: 6;
+            padding-left: 15px !important;
+            background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 58%);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
         }
-        .event-chip.highlight-border::after {
-            content: ''; position: absolute; top: 0; left: -100%; width: 60%; height: 100%;
-            background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 50%, rgba(255, 255, 255, 100%));
-            transform: skewX(-25deg); animation: shimmer-sweep 3s infinite; pointer-events: none;
+        .event-chip.highlight-border.mini-grid-item {
+            padding-left: 11px !important;
         }
-        @keyframes shimmer-sweep { 0% { left: -150%; } 30% { left: 150%; } 100% { left: 150%; } }
+        .event-chip.highlight-border::before {
+            content: '';
+            position: absolute;
+            left: 3px;
+            top: 3px;
+            bottom: 3px;
+            width: 4px;
+            border-radius: 3px;
+            background: linear-gradient(180deg, #fef08a 0%, #f59e0b 100%);
+            box-shadow: 0 0 3px rgba(251, 191, 36, 0.7);
+            pointer-events: none;
+        }
+        .event-chip.highlight-border.mini-grid-item::before {
+            left: 2px;
+            width: 3px;
+        }
 
         /* ================= 右側複合面板 ================= */
         .memo-wrapper { 
@@ -886,7 +916,7 @@
             background: transparent;
             color: var(--text-muted);
             font-size: 0.9rem;
-            font-weight: 800;
+            font-weight: 700;
             padding: 5px 12px;
             border-radius: 6px;
             cursor: pointer;
@@ -896,11 +926,11 @@
             line-height: 1.2;
             white-space: nowrap;
         }
-        .side-tab-btn:hover { color: var(--text-main); background: var(--bg-header); }
+        .side-tab-btn:hover { color: var(--text-main); background: var(--bg-hover); }
         .side-tab-btn.active {
             background-color: var(--primary-color) !important;
             color: #ffffff !important;
-            box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.14);
         }
         .side-tab-btn.active .badge {
             background-color: #ffffff !important;
@@ -915,7 +945,7 @@
             overflow: hidden;
         }
 
-        .memo-badge { background-color: var(--today-bg); color: var(--primary-color); font-size: 0.74rem; font-weight: 800; padding: 3px 7px; border-radius: 12px; border: 1px solid rgba(96, 165, 250, 0.25); letter-spacing: 0.5px; }
+        .memo-badge { background-color: var(--primary-soft); color: var(--primary-color); font-size: 0.74rem; font-weight: 700; padding: 3px 7px; border-radius: 12px; border: 1px solid var(--primary-ring); letter-spacing: 0.4px; }
         
         #sideMemoArea { 
             flex: 1; 
@@ -926,9 +956,9 @@
             outline: none; 
             background-color: transparent; 
             color: var(--text-main); 
-            line-height: 1.65; 
-            font-size: 1.02rem; 
-            font-weight: 600;
+            line-height: 1.7; 
+            font-size: 1rem; 
+            font-weight: 500;
             padding: 16px; 
             box-sizing: border-box;
             overflow-y: auto;
@@ -939,9 +969,9 @@
             width: 100%;
             height: 100%;
             color: var(--text-main);
-            line-height: 1.65; 
-            font-size: 1.02rem; 
-            font-weight: 600;
+            line-height: 1.7; 
+            font-size: 1rem; 
+            font-weight: 500;
             white-space: pre-wrap;
             word-break: break-word;
             overflow-y: auto;
@@ -957,17 +987,17 @@
         #sideMemoArea::-webkit-scrollbar-thumb,
         .memo-preview-area::-webkit-scrollbar-thumb,
         .side-events-scroll::-webkit-scrollbar-thumb { 
-            background: rgba(0,0,0,0.22); 
+            background: rgba(0,0,0,0.2); 
             border-radius: 4px; 
         }
         body.theme-dark #sideMemoArea::-webkit-scrollbar-thumb,
         body.theme-dark .memo-preview-area::-webkit-scrollbar-thumb,
-        body.theme-dark .side-events-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25); }
+        body.theme-dark .side-events-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); }
 
         .memo-clickable-link {
             color: var(--primary-color) !important;
             text-decoration: underline !important;
-            font-weight: 700;
+            font-weight: 600;
             cursor: pointer;
             word-break: break-all;
         }
@@ -979,7 +1009,7 @@
             padding: 12px 16px;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 11px;
         }
 
         .side-date-header {
@@ -1005,7 +1035,7 @@
             color: var(--modal-lunar-text);
             border-radius: 8px;
             padding: 10px 14px;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             line-height: 1.6;
         }
 
@@ -1014,28 +1044,44 @@
             border: 1px solid var(--border-color);
             border-left: 5px solid var(--primary-color);
             border-radius: 8px;
-            padding: 10px 14px;
-            box-shadow: 0 1px 4px var(--chip-shadow);
+            padding: 11px 14px;
+            box-shadow: 0 1px 3px var(--chip-shadow);
             position: relative;
             flex-shrink: 0;
+            cursor: pointer;
+            touch-action: manipulation;
+            transition: transform 0.08s ease, box-shadow 0.12s ease, border-color 0.12s ease;
         }
         .side-event-card:hover {
             box-shadow: 0 3px 8px var(--chip-shadow);
-            transform: translateY(-1px);
+            border-color: var(--primary-color);
+        }
+        .side-event-card:active {
+            transform: scale(0.985);
+        }
+        .side-event-card.highlight-card {
+            box-shadow: 0 2px 6px var(--chip-shadow);
+        }
+        .side-event-card.pulse-focus {
+            animation: side-card-focus-flash 0.55s ease-out;
+        }
+        @keyframes side-card-focus-flash {
+            0% { box-shadow: 0 0 0 3px var(--primary-color), 0 0 14px var(--primary-ring); }
+            100% { box-shadow: 0 1px 3px var(--chip-shadow); }
         }
 
         .side-event-title {
-            font-weight: 700;
-            font-size: 1rem; 
+            font-weight: 600;
+            font-size: 0.98rem; 
             color: var(--text-main);
             white-space: pre-wrap;
             word-break: break-word;
-            line-height: 1.45;
+            line-height: 1.5;
         }
 
         .side-event-meta {
-            font-size: 0.86rem; 
-            font-weight: 600;
+            font-size: 0.85rem; 
+            font-weight: 500;
             color: var(--text-muted);
             margin-top: 6px;
             display: flex;
@@ -1043,7 +1089,7 @@
             align-items: center;
         }
 
-        .side-event-actions { display: flex; gap: 6px; opacity: 0.9; }
+        .side-event-actions { display: flex; gap: 6px; opacity: 0.92; }
         .side-event-actions button { padding: 2px 7px; font-size: 0.78rem; }
 
         .memo-collapsed-bar {
@@ -1058,15 +1104,14 @@
             gap: 14px;
             background-color: var(--bg-surface);
         }
-        .memo-collapsed-bar:hover { background-color: var(--bg-header); }
+        .memo-collapsed-bar:hover { background-color: var(--bg-hover); }
 
         .memo-collapsed-bar .collapsed-title {
             writing-mode: vertical-rl;
             letter-spacing: 4px;
-            font-size: 0.95rem;
-            font-weight: 800;
+            font-size: 0.94rem;
+            font-weight: 700;
             color: var(--text-main);
-            opacity: 0.85;
             margin: 6px 0;
         }
 
@@ -1118,9 +1163,9 @@
             padding: 3px 9px;
             border-radius: 6px;
             font-size: 0.8rem;
-            font-weight: 800;
-            color: #38bdf8;
-            border: 1px solid rgba(56, 189, 248, 0.35);
+            font-weight: 700;
+            color: #7dd3fc;
+            border: 1px solid rgba(125, 211, 252, 0.35);
             pointer-events: none;
             z-index: 2;
         }
@@ -1131,12 +1176,12 @@
             padding-right: 4px;
         }
         .fw-picker-scroll::-webkit-scrollbar { width: 6px; }
-        .fw-picker-scroll::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.25); border-radius: 4px; }
-        body.theme-dark .fw-picker-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25); }
+        .fw-picker-scroll::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.22); border-radius: 4px; }
+        body.theme-dark .fw-picker-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); }
 
         .fw-grid-category-title {
             font-size: 0.82rem;
-            font-weight: 800;
+            font-weight: 700;
             color: var(--text-muted);
             text-transform: uppercase;
             letter-spacing: 0.5px;
@@ -1172,13 +1217,13 @@
         }
         .fw-tile-card:hover {
             border-color: var(--primary-color);
-            background-color: var(--today-bg);
+            background-color: var(--primary-soft);
             transform: translateY(-1px);
         }
         .fw-tile-card.active {
             border-color: var(--primary-color) !important;
-            background-color: var(--today-bg) !important;
-            box-shadow: 0 0 10px rgba(37, 99, 235, 0.28);
+            background-color: var(--primary-soft) !important;
+            box-shadow: 0 0 8px var(--primary-ring);
         }
         .fw-tile-icon {
             font-size: 1.25rem;
@@ -1191,15 +1236,15 @@
         }
         .fw-tile-name {
             font-size: 0.85rem;
-            font-weight: 800;
+            font-weight: 700;
             color: var(--text-main);
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
-            line-height: 1.2;
+            line-height: 1.25;
         }
         .fw-tile-desc {
-            font-size: 0.72rem;
+            font-size: 0.74rem;
             color: var(--text-muted);
             white-space: nowrap;
             overflow: hidden;
@@ -1209,25 +1254,27 @@
         }
 
         /* ================= 彈窗樣式 ================= */
+        #noteModal.fade { transition: opacity 0.12s linear; }
+        #noteModal.fade .modal-dialog { transition: transform 0.14s ease-out; }
         #noteModal .modal-dialog { max-width: 580px; max-height: 94vh; margin: 1.75rem auto; }
         #noteModal .modal-content {
             max-height: 94vh;
             display: flex;
             flex-direction: column;
             overflow: hidden;
-            box-shadow: 0 12px 36px rgba(0,0,0,0.35);
+            box-shadow: 0 12px 36px rgba(0,0,0,0.3);
         }
         #noteModal .modal-header { padding: 14px 22px; flex-shrink: 0; }
-        #noteModal .modal-title { font-size: 1.42rem !important; letter-spacing: 0.5px; }
+        #noteModal .modal-title { font-size: 1.35rem !important; letter-spacing: 0.4px; }
         #noteModal .modal-body { padding: 16px 22px; overflow-y: auto; flex: 1 1 auto; min-height: 0; }
         #noteModal .modal-footer { padding: 14px 22px; flex-shrink: 0; background-color: var(--bg-header); }
 
         #noteModal .modal-body::-webkit-scrollbar { width: 6px; }
-        #noteModal .modal-body::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.25); border-radius: 4px; }
-        body.theme-dark #noteModal .modal-body::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25); }
+        #noteModal .modal-body::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.22); border-radius: 4px; }
+        body.theme-dark #noteModal .modal-body::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); }
 
-        #noteModal .form-label { font-size: 1.05rem !important; font-weight: 800 !important; margin-bottom: 6px; }
-        #dateRange { font-size: 1.14rem !important; padding: 8px 12px !important; border-radius: 8px; letter-spacing: 0.5px; }
+        #noteModal .form-label { font-size: 1rem !important; font-weight: 700 !important; margin-bottom: 6px; color: var(--text-main); }
+        #dateRange { font-size: 1.08rem !important; padding: 8px 12px !important; border-radius: 8px; letter-spacing: 0.4px; }
 
         .modal-lunar-box {
             background-color: var(--modal-lunar-bg) !important;
@@ -1242,18 +1289,18 @@
         .modal-lunar-box .lunar-header-line,
         .side-lunar-integrated .lunar-header-line {
             color: var(--modal-lunar-text) !important;
-            font-weight: 800;
-            font-size: 0.96rem !important;
-            letter-spacing: 0.02em;
+            font-weight: 700;
+            font-size: 0.95rem !important;
+            letter-spacing: 0.015em;
         }
 
-        .lunar-yi-title { color: var(--modal-lunar-yi-title) !important; font-weight: 900 !important; font-size: 0.96rem !important; }
-        .lunar-yi-content { color: var(--modal-lunar-yi-text) !important; font-weight: 800 !important; font-size: 0.95rem !important; }
-        .lunar-ji-title { color: var(--modal-lunar-ji-title) !important; font-weight: 900 !important; font-size: 0.96rem !important; }
-        .lunar-ji-content { color: var(--modal-lunar-ji-text) !important; font-weight: 800 !important; font-size: 0.95rem !important; }
+        .lunar-yi-title { color: var(--modal-lunar-yi-title) !important; font-weight: 700 !important; font-size: 0.94rem !important; }
+        .lunar-yi-content { color: var(--modal-lunar-yi-text) !important; font-weight: 600 !important; font-size: 0.93rem !important; }
+        .lunar-ji-title { color: var(--modal-lunar-ji-title) !important; font-weight: 700 !important; font-size: 0.94rem !important; }
+        .lunar-ji-content { color: var(--modal-lunar-ji-text) !important; font-weight: 600 !important; font-size: 0.93rem !important; }
 
-        #modalHolidayInfo { font-size: 0.95rem !important; padding: 7px 11px !important; }
-        #customIconInput { height: 32px !important; font-size: 0.95rem !important; border-radius: 6px; }
+        #modalHolidayInfo { font-size: 0.94rem !important; padding: 7px 11px !important; }
+        #customIconInput { height: 32px !important; font-size: 0.92rem !important; border-radius: 6px; }
 
         .icon-selector, .color-selector { 
             display: flex; 
@@ -1285,17 +1332,18 @@
             align-items: center; 
             justify-content: center; 
             background: var(--bg-surface); 
-            font-size: 1.25rem !important; 
+            font-size: 1.2rem !important; 
             position: relative;
             box-sizing: border-box;
             line-height: 1;
+            transition: transform 0.14s ease, border-color 0.14s ease;
         }
-        .icon-selector label:hover { transform: scale(1.12); }
+        .icon-selector label:hover { transform: scale(1.1); }
         .icon-selector input[type="radio"]:checked + label { 
             border: 2px solid var(--primary-color); 
-            background-color: var(--today-bg); 
-            transform: scale(1.18); 
-            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.28); 
+            background-color: var(--primary-soft); 
+            transform: scale(1.15); 
+            box-shadow: 0 2px 8px var(--primary-ring); 
             z-index: 2;
         }
         
@@ -1312,12 +1360,13 @@
             background-color: var(--base-color); 
             position: relative;
             box-sizing: border-box;
+            transition: transform 0.14s ease;
         }
-        .color-selector label:hover { transform: scale(1.12); }
+        .color-selector label:hover { transform: scale(1.1); }
         .color-selector input[type="radio"]:checked + label { 
             border: 2.5px solid var(--text-main); 
-            transform: scale(1.18); 
-            box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+            transform: scale(1.15); 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.22);
             z-index: 2;
         }
 
@@ -1329,8 +1378,8 @@
             transform: translate(-50%, -50%);
             color: #fff; 
             font-size: 15px; 
-            font-weight: 900; 
-            text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+            font-weight: 800; 
+            text-shadow: 0 1px 2px rgba(0,0,0,0.55);
             line-height: 1;
             pointer-events: none;
         }
@@ -1352,7 +1401,7 @@
             width: 33px !important;
             height: 33px !important;
             border: 2px dashed var(--border-color) !important;
-            font-size: 1.1rem !important;
+            font-size: 1.05rem !important;
             background-color: var(--base-color);
         }
         .custom-color-icon {
@@ -1365,11 +1414,12 @@
         .color-selector input[type="radio"]:checked + label .custom-color-icon { opacity: 0.35; }
 
         #noteTextarea {
-            font-size: 1.15rem !important;
-            line-height: 1.6 !important;
+            font-size: 1.08rem !important;
+            line-height: 1.65 !important;
             padding: 12px 14px !important;
             border-radius: 8px;
             min-height: 125px;
+            font-weight: 500 !important;
         }
 
         .form-switch .form-check-input {
@@ -1377,18 +1427,18 @@
             height: 1.25em !important;
             margin-right: 8px;
         }
-        .form-check-label { font-size: 1.02rem !important; line-height: 1.45; user-select: none; }
+        .form-check-label { font-size: 0.98rem !important; line-height: 1.45; user-select: none; }
 
         #noteModal .modal-footer .btn {
-            font-size: 1.02rem !important;
+            font-size: 0.98rem !important;
             padding: 8px 22px !important;
             border-radius: 8px;
-            font-weight: 800 !important;
+            font-weight: 700 !important;
         }
 
         .shortcut-group-title {
             font-size: 0.95rem;
-            font-weight: 800;
+            font-weight: 700;
             color: var(--primary-color);
             margin-bottom: 8px;
             display: flex;
@@ -1402,15 +1452,15 @@
             padding: 6px 0;
             border-bottom: 1px dashed var(--border-color);
             font-size: 0.92rem;
-            font-weight: 600;
+            font-weight: 500;
         }
         .shortcut-item:last-child { border-bottom: none; }
 
         .swal2-popup { background-color: var(--bg-surface) !important; color: var(--text-main) !important; border-radius: 16px !important; border: 1px solid var(--border-color); padding: 1.8em 1.4em !important; }
-        .swal2-title { color: var(--text-main) !important; font-weight: 800 !important; padding-bottom: 8px; font-size: 1.35rem !important; }
-        .swal2-html-container { color: var(--text-muted) !important; font-weight: 600; font-size: 1rem !important; }
+        .swal2-title { color: var(--text-main) !important; font-weight: 700 !important; padding-bottom: 8px; font-size: 1.32rem !important; }
+        .swal2-html-container { color: var(--text-muted) !important; font-weight: 500; font-size: 0.98rem !important; }
         .swal2-actions { display: flex !important; flex-wrap: nowrap !important; justify-content: center !important; gap: 14px !important; margin-top: 1.6em !important; } 
-        .swal2-actions button { margin: 0 !important; font-weight: 700 !important; letter-spacing: 0.5px; padding: 8px 22px !important; border-radius: 8px !important; white-space: nowrap !important; }
+        .swal2-actions button { margin: 0 !important; font-weight: 600 !important; letter-spacing: 0.4px; padding: 8px 22px !important; border-radius: 8px !important; white-space: nowrap !important; }
 
         /* ================= 響應式排版 (RWD) ================= */
         @media (max-width: 1400px) {
@@ -1520,7 +1570,7 @@
     </div>
     
     <div class="nav-tools">
-        <select class="form-select form-select-sm shadow-none fw-bold" id="themeSelector" style="width: 136px; flex-shrink: 0; font-size: 0.9rem; background-color: var(--bg-surface); color: var(--text-main); border-color: var(--border-color);">
+        <select class="form-select form-select-sm shadow-none fw-semibold" id="themeSelector" style="width: 136px; flex-shrink: 0; font-size: 0.9rem; background-color: var(--bg-surface); color: var(--text-main); border-color: var(--border-color);">
             <option value="theme-default">👔 商務預設</option>
             <option value="theme-fresh">🌿 綠意清新</option>
             <option value="theme-sakura">🌸 櫻花浪漫</option>
@@ -1544,20 +1594,16 @@
                 <i class="bi bi-cloud-download"></i><span class="d-none d-xl-inline">備份</span>
             </button>
 
-            <div class="vr mx-1 d-none d-md-block border-2" style="opacity: 0.15;"></div>
+            <div class="vr mx-1 d-none d-md-block border-2" style="opacity: 0.18;"></div>
             
-            <button class="btn btn-outline-danger btn-sm d-flex align-items-center gap-1 px-2 fw-bold" id="deleteOldBtn" title="刪除舊紀錄 (快捷鍵: Alt+D)" style="font-size: 0.9rem;">
+            <button class="btn btn-outline-danger btn-sm d-flex align-items-center gap-1 px-2 fw-semibold" id="deleteOldBtn" title="刪除舊紀錄 (快捷鍵: Alt+D)" style="font-size: 0.9rem;">
                 <i class="bi bi-calendar-x"></i><span class="d-none d-xl-inline">刪紀錄</span>
             </button>
-            <button class="btn btn-danger btn-sm d-flex align-items-center gap-1 px-2 fw-bold shadow-sm" id="clearAllBtn" title="清空所有資料 (快捷鍵: Ctrl+Shift+Delete)" style="font-size: 0.9rem;">
+            <button class="btn btn-danger btn-sm d-flex align-items-center gap-1 px-2 fw-semibold shadow-sm" id="clearAllBtn" title="清空所有資料 (快捷鍵: Ctrl+Shift+Delete)" style="font-size: 0.9rem;">
                 <i class="bi bi-trash3-fill"></i><span class="d-none d-xl-inline">清空</span>
             </button>
 
-            <div class="vr mx-1 d-none d-md-block border-2" style="opacity: 0.15;"></div>
-
-            <button class="btn btn-custom-outline btn-sm px-2" id="darkModeBtn" title="切換深色/淺色模式 (快捷鍵: Alt+J)">
-                <i class="bi bi-moon"></i>
-            </button>
+            <div class="vr mx-1 d-none d-md-block border-2" style="opacity: 0.18;"></div>
 
             <button class="btn btn-custom-outline btn-sm px-2" id="helpBtn" title="快捷鍵說明 (快捷鍵: F1 或 ?)">
                 <i class="bi bi-question-circle"></i>
@@ -1595,13 +1641,12 @@
             </div>
             <div class="d-flex align-items-center gap-1">
                 <div id="memoToolsGroup" class="d-flex align-items-center gap-1 d-none">
-                    <button class="btn btn-custom-outline btn-sm py-0 px-2 fw-bold" id="memoToggleBtn" title="切換 編輯 / 連結模式" style="font-size: 0.82rem; height: 28px;">
+                    <button class="btn btn-custom-outline btn-sm py-0 px-2 fw-semibold" id="memoToggleBtn" title="切換 編輯 / 連結模式" style="font-size: 0.82rem; height: 28px;">
                         <i class="bi bi-link-45deg"></i> <span id="memoToggleText">連結</span>
                     </button>
-                    <span class="memo-badge" id="saveStatus">AUTO-SAVE</span>
                 </div>
                 
-                <button class="btn btn-custom-outline btn-sm py-0 px-2 fw-bold" id="memoCollapseBtn" title="收合成一條線 (快捷鍵: Ctrl+M)" style="font-size: 0.85rem; height: 28px;">
+                <button class="btn btn-custom-outline btn-sm py-0 px-2 fw-semibold" id="memoCollapseBtn" title="收合成一條線 (快捷鍵: Ctrl+空白鍵)" style="font-size: 0.85rem; height: 28px;">
                     <i class="bi bi-chevron-bar-right"></i>
                 </button>
             </div>
@@ -1613,9 +1658,9 @@
                 <div class="side-date-header-top">
                     <div>
                         <h6 class="m-0 fw-bold text-main" id="sideSelectedDateTitle" style="font-size: 1.05rem;">--</h6>
-                        <small class="text-muted fw-bold" id="sideSelectedDateSub" style="font-size: 0.84rem;">點選日曆格子切換日期</small>
+                        <small class="text-muted fw-semibold" id="sideSelectedDateSub" style="font-size: 0.84rem;">點選日曆格子切換日期</small>
                     </div>
-                    <button class="btn btn-primary-custom btn-sm py-1 px-3" id="sideAddEventBtn" title="新增這天的行程 (快捷鍵: 空白鍵 或 Alt+N)">
+                    <button class="btn btn-primary-custom btn-sm py-1 px-3" id="sideAddEventBtn" title="新增這天的行程 (快捷鍵: Alt+N)">
                         <i class="bi bi-plus-lg"></i> 新增
                     </button>
                 </div>
@@ -1639,7 +1684,7 @@
         </div>
 
         <!-- 收合條 -->
-        <div class="memo-collapsed-bar" id="memoCollapsedBar" title="點擊展開 (快捷鍵: Ctrl+M)">
+        <div class="memo-collapsed-bar" id="memoCollapsedBar" title="點擊展開 (快捷鍵: Ctrl+空白鍵)">
             <i class="bi bi-layout-sidebar-inset-reverse text-primary fs-5"></i>
             <span class="collapsed-title" id="collapsedTitle">當日事件</span>
             <i class="bi bi-chevron-bar-left text-muted mt-auto mb-2" style="font-size: 1.1rem;"></i>
@@ -1660,20 +1705,20 @@
                 <input type="hidden" id="currentEditId">
                 
                 <div class="mb-3">
-                    <label class="form-label fw-bold opacity-85">🗓️ 選擇日期區間：</label>
-                    <input type="text" class="form-control fw-bold" id="dateRange" placeholder="選擇日期區間" readonly>
+                    <label class="form-label">🗓️ 選擇日期區間：</label>
+                    <input type="text" class="form-control fw-semibold" id="dateRange" placeholder="選擇日期區間" readonly>
                     
                     <div id="modalHolidayInfo" class="holiday-detail-box mt-2 px-3 py-2 rounded align-items-center gap-2 d-none">
                         <i class="bi bi-flag-fill text-danger fs-6"></i>
-                        <div id="modalHolidayText" class="fw-bold flex-1 w-100"></div>
+                        <div id="modalHolidayText" class="fw-semibold flex-1 w-100"></div>
                     </div>
                 </div>
                 
 				<div class="mb-3">
 					<div class="d-flex justify-content-between align-items-center mb-1">
-                        <label class="form-label fw-bold opacity-85 m-0">選擇圖示：</label>
+                        <label class="form-label m-0">選擇圖示：</label>
                         <div class="d-flex align-items-center gap-1" style="max-width: 160px;">
-                            <input type="text" class="form-control form-control-sm text-center fw-bold px-2" id="customIconInput" placeholder="自訂圖示" maxlength="4" style="background: var(--bg-surface); color: var(--text-main); border-color: var(--border-color);" title="輸入 Emoji 或文字">
+                            <input type="text" class="form-control form-control-sm text-center fw-semibold px-2" id="customIconInput" placeholder="自訂圖示" maxlength="4" style="background: var(--bg-surface); color: var(--text-main); border-color: var(--border-color);" title="輸入 Emoji 或文字">
                         </div>
                     </div>
 					<div class="icon-selector" id="iconPicker">
@@ -1691,22 +1736,22 @@
 				</div>
 
                 <div class="mb-3">
-                    <label class="form-label fw-bold opacity-85 mb-1">選擇顏色：</label>
+                    <label class="form-label mb-1">選擇顏色：</label>
                     <div class="color-selector" id="colorPicker">
                         <input type="radio" name="noteColor" id="colorWine" value="#be123c">
                         <label for="colorWine" style="--base-color: #be123c;" title="典雅酒紅"></label>
 
-                        <input type="radio" name="noteColor" id="colorOrange" value="#ea580c">
-                        <label for="colorOrange" style="--base-color: #ea580c;" title="活力橘"></label>
+                        <input type="radio" name="noteColor" id="colorOrange" value="#c2410c">
+                        <label for="colorOrange" style="--base-color: #c2410c;" title="溫潤暖橘"></label>
 
                         <input type="radio" name="noteColor" id="colorLightYellow" value="#fef08a">
                         <label for="colorLightYellow" style="--base-color: #fef08a;" title="柔和淡黃"></label>
 
-                        <input type="radio" name="noteColor" id="colorGreen" value="#16a34a">
-                        <label for="colorGreen" style="--base-color: #16a34a;" title="森林翠綠"></label>
+                        <input type="radio" name="noteColor" id="colorGreen" value="#15803d">
+                        <label for="colorGreen" style="--base-color: #15803d;" title="森林深綠"></label>
 
-                        <input type="radio" name="noteColor" id="colorCyan" value="#0891b2">
-                        <label for="colorCyan" style="--base-color: #0891b2;" title="孔雀湖藍"></label>
+                        <input type="radio" name="noteColor" id="colorCyan" value="#0e7490">
+                        <label for="colorCyan" style="--base-color: #0e7490;" title="孔雀湖藍"></label>
 
                         <input type="radio" name="noteColor" id="colorBlue" value="#2563eb" checked>
                         <label for="colorBlue" style="--base-color: #2563eb;" title="商務深藍"></label>
@@ -1714,49 +1759,49 @@
                         <input type="radio" name="noteColor" id="colorNavy" value="#1e3a8a">
                         <label for="colorNavy" style="--base-color: #1e3a8a;" title="深海軍藍"></label>
 
-                        <input type="radio" name="noteColor" id="colorPurple" value="#7c3aed">
-                        <label for="colorPurple" style="--base-color: #7c3aed;" title="尊爵皇家紫"></label>
+                        <input type="radio" name="noteColor" id="colorPurple" value="#6d28d9">
+                        <label for="colorPurple" style="--base-color: #6d28d9;" title="尊爵皇家紫"></label>
 
-                        <input type="radio" name="noteColor" id="colorPink" value="#d946ef">
-                        <label for="colorPink" style="--base-color: #d946ef;" title="亮麗洋紅(粉紅)"></label>
+                        <input type="radio" name="noteColor" id="colorPink" value="#a21caf">
+                        <label for="colorPink" style="--base-color: #a21caf;" title="典雅紫紅"></label>
 
                         <input type="radio" name="noteColor" id="colorBrown" value="#854d0e">
                         <label for="colorBrown" style="--base-color: #854d0e;" title="大地焦糖棕"></label>
 
                         <div class="custom-color-item position-relative">
-                            <input type="radio" name="noteColor" id="colorCustomRadio" value="#6366f1">
-                            <label for="colorCustomRadio" id="customColorLabel" style="--base-color: #6366f1;" title="自訂任意顏色"><span class="custom-color-icon">🎨</span></label>
-                            <input type="color" id="nativeColorInput" value="#6366f1" class="position-absolute opacity-0" style="width:0;height:0;pointer-events:none;">
+                            <input type="radio" name="noteColor" id="colorCustomRadio" value="#4f46e5">
+                            <label for="colorCustomRadio" id="customColorLabel" style="--base-color: #4f46e5;" title="自訂任意顏色"><span class="custom-color-icon">🎨</span></label>
+                            <input type="color" id="nativeColorInput" value="#4f46e5" class="position-absolute opacity-0" style="width:0;height:0;pointer-events:none;">
                         </div>
                     </div>
                 </div>
                 
                 <div class="mb-3">
-                    <label class="form-label fw-bold opacity-85">行程內容：</label>
-                    <textarea class="form-control fw-bold" id="noteTextarea" rows="4" placeholder="請輸入行程內容..."></textarea>
+                    <label class="form-label">行程內容：</label>
+                    <textarea class="form-control" id="noteTextarea" rows="4" placeholder="請輸入行程內容..."></textarea>
                 </div>
                 
                 <div class="d-flex flex-column gap-2 pt-1">
                     <div class="form-check form-switch m-0 d-flex align-items-center">
                         <input class="form-check-input mt-0" type="checkbox" role="switch" id="holidayCheckbox" style="cursor: pointer;">
-                        <label class="form-check-label fw-bold text-danger" for="holidayCheckbox" style="cursor: pointer;">
+                        <label class="form-check-label fw-semibold text-danger" for="holidayCheckbox" style="cursor: pointer;">
                             🏖️ 設為國定連假 / 連續假期 (日曆顯示放假彩帶與天數進度)
                         </label>
                     </div>
 
                     <div class="form-check form-switch m-0 d-flex align-items-center">
                         <input class="form-check-input mt-0" type="checkbox" role="switch" id="highlightCheckbox" style="cursor: pointer;">
-                        <label class="form-check-label fw-bold opacity-85" for="highlightCheckbox" style="cursor: pointer;">
-                            ✨ 啟用金屬掃光 (凸顯高質感重要行程)
+                        <label class="form-check-label fw-semibold" for="highlightCheckbox" style="cursor: pointer; color: var(--text-main);">
+                            ✨ 啟用重點柔光標記 (以溫和呼吸光暈凸顯重要行程)
                         </label>
                     </div>
                 </div>
             </div>
             
             <div class="modal-footer d-flex justify-content-between">
-                <button type="button" class="btn btn-outline-danger fw-bold" id="deleteNoteBtn" style="display: none;">刪除</button>
+                <button type="button" class="btn btn-outline-danger" id="deleteNoteBtn" style="display: none;">刪除</button>
                 <div class="ms-auto d-flex gap-2">
-                    <button type="button" class="btn btn-secondary fw-bold" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
                     <button type="button" class="btn btn-primary-custom" id="saveNoteBtn">儲存</button>
                 </div>
             </div>
@@ -1779,19 +1824,19 @@
                     <div class="col-md-6">
                         <div class="shortcut-group-title"><i class="bi bi-lightning-charge"></i> 核心常用</div>
                         <div class="shortcut-item"><span>切換選取日期</span><span><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></span></div>
-                        <div class="shortcut-item"><span>新增行程</span><span><kbd>空白鍵</kbd> 或 <kbd>Alt + N</kbd></span></div>
+                        <div class="shortcut-item"><span>新增行程</span><span><kbd>Alt + N</kbd></span></div>
                         <div class="shortcut-item"><span>設定日曆花火</span><span><kbd>Alt + F</kbd> 或點選日期數字</span></div>
                         <div class="shortcut-item"><span>切換至 當日事件</span><span><kbd>Alt + 1</kbd></span></div>
                         <div class="shortcut-item"><span>切換至 記事本</span><span><kbd>Alt + 2</kbd></span></div>
-                        <div class="shortcut-item"><span>收合 / 展開側面板</span><span><kbd>Ctrl + M</kbd></span></div>
+                        <div class="shortcut-item"><span>收合 / 展開側面板</span><span><kbd>Ctrl + 空白鍵</kbd></span></div>
                         <div class="shortcut-item"><span>自訂行事曆名稱</span><span><kbd>F2</kbd></span></div>
                         <div class="shortcut-item"><span>開啟此說明視窗</span><span><kbd>F1</kbd> 或 <kbd>?</kbd></span></div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="shortcut-group-title"><i class="bi bi-flag"></i> 自訂國定連假與導航</div>
-                        <div class="shortcut-item"><span>自訂連續假期</span><span class="text-muted fw-bold">新增行程時勾選「設為國定連假」即可</span></div>
-                        <div class="shortcut-item"><span>連假視覺效果</span><span class="text-muted fw-bold">顯示橫幅彩帶、天數進度與休假標籤</span></div>
+                        <div class="shortcut-item"><span>自訂連續假期</span><span class="text-muted fw-semibold">新增行程時勾選「設為國定連假」即可</span></div>
+                        <div class="shortcut-item"><span>連假視覺效果</span><span class="text-muted fw-semibold">顯示橫幅彩帶、天數進度與休假標籤</span></div>
                         <div class="shortcut-item"><span>返回今天</span><span><kbd>Home</kbd></span></div>
                         <div class="shortcut-item"><span>切換 上月 / 下月</span><span><kbd>PageUp</kbd> / <kbd>PageDown</kbd></span></div>
                         <div class="shortcut-item"><span>滾輪 / 觸控切換</span><span><kbd>滾動滾輪</kbd> / <kbd>左右滑動</kbd></span></div>
@@ -1800,7 +1845,6 @@
                     <div class="col-md-6">
                         <div class="shortcut-group-title"><i class="bi bi-palette"></i> 顯示與檢視</div>
                         <div class="shortcut-item"><span>開啟 / 關閉農民曆</span><span><kbd>Alt + L</kbd></span></div>
-                        <div class="shortcut-item"><span>切換深色 / 淺色模式</span><span><kbd>Alt + J</kbd></span></div>
                     </div>
 
                     <div class="col-md-6">
@@ -1814,10 +1858,12 @@
 
                     <div class="col-12">
                         <div class="shortcut-group-title"><i class="bi bi-mouse"></i> 滑鼠與觸控操作</div>
-                        <div class="shortcut-item"><span>點選格子的日期數字</span><span class="text-primary fw-bold">彈出網格選單與即時 Demo 預覽設定花火</span></div>
-                        <div class="shortcut-item"><span>單擊日期格子空白處 / 連假彩帶</span><span class="text-muted fw-bold">選取日期並切換查看「當日事件」</span></div>
-                        <div class="shortcut-item"><span>連按兩下 (雙擊) 日期格空白處</span><span class="text-muted fw-bold">直接在該日期建立新行程</span></div>
-                        <div class="shortcut-item"><span>連按兩下 (雙擊) 連假彩帶或行程</span><span class="text-muted fw-bold">直接開啟該行程的編輯視窗</span></div>
+                        <div class="shortcut-item"><span>點選格子的日期數字</span><span class="text-primary fw-semibold">彈出網格選單與即時 Demo 預覽設定花火</span></div>
+                        <div class="shortcut-item"><span>單擊日期格子空白處 / 連假彩帶</span><span class="text-muted fw-semibold">選取日期並切換查看「當日事件」</span></div>
+                        <div class="shortcut-item"><span><kbd>Ctrl</kbd> + 滑鼠左鍵（日期格空白處）</span><span class="text-primary fw-semibold">立即在該日期新增行程</span></div>
+                        <div class="shortcut-item"><span><kbd>Ctrl</kbd> + 滑鼠左鍵（行程 / 連假彩帶 / 側欄卡片）</span><span class="text-primary fw-semibold">立即開啟該項目的編輯視窗</span></div>
+                        <div class="shortcut-item"><span>連按兩下 (雙擊) 日期格空白處</span><span class="text-muted fw-semibold">直接在該日期建立新行程</span></div>
+                        <div class="shortcut-item"><span>連按兩下 (雙擊) 連假彩帶、行程或側欄卡片</span><span class="text-muted fw-semibold">直接開啟該行程的編輯視窗</span></div>
                     </div>
                 </div>
             </div>
@@ -2576,14 +2622,14 @@
                 <div class="text-start mt-2" style="font-size: 0.92rem;">
                     <div class="d-flex justify-content-between align-items-center mb-1">
                         <label class="form-label fw-bold m-0">JSON 記錄檔網址：</label>
-                        <button type="button" class="btn btn-link btn-sm p-0 text-danger text-decoration-none fw-bold" onclick="document.getElementById('swalRemoteUrlInput').value=''" title="清空文字框">清空網址</button>
+                        <button type="button" class="btn btn-link btn-sm p-0 text-danger text-decoration-none fw-semibold" onclick="document.getElementById('swalRemoteUrlInput').value=''" title="清空文字框">清空網址</button>
                     </div>
-                    <input type="url" id="swalRemoteUrlInput" class="form-control fw-bold" placeholder="https://.../calendar.json" value="${escapeHtml(currentUrl)}">
+                    <input type="url" id="swalRemoteUrlInput" class="form-control fw-semibold" placeholder="https://.../calendar.json" value="${escapeHtml(currentUrl)}">
                     <small class="text-muted d-block mt-1">💡 支援 GitHub Raw、Gist Raw 或任何開放 CORS 的 JSON 檔案連結。</small>
                     
                     <div class="form-check form-switch mt-3">
                         <input class="form-check-input" type="checkbox" id="swalAutoLoadCheck" ${isAutoLoad ? 'checked' : ''} style="cursor: pointer;">
-                        <label class="form-check-label fw-bold" for="swalAutoLoadCheck" style="cursor: pointer;">
+                        <label class="form-check-label fw-semibold" for="swalAutoLoadCheck" style="cursor: pointer;">
                             每次開啟行事曆時自動從此網址載入資料
                         </label>
                     </div>
@@ -2753,13 +2799,6 @@
         }
     }
 
-    function toggleDarkMode() {
-        const currentTheme = document.body.className || 'theme-default';
-        const newTheme = currentTheme === 'theme-dark' ? 'theme-default' : 'theme-dark';
-        document.getElementById('themeSelector').value = newTheme;
-        applyTheme(newTheme);
-    }
-
     function toggleLunarDisplay() {
         showLunar = !showLunar;
         localStorage.setItem(LUNAR_KEY, showLunar);
@@ -2795,9 +2834,12 @@
     }
 
     /* ================= 側邊面板頁籤與記事本功能支援 ================= */
-    function switchSideTab(tabName) {
+    function switchSideTab(tabName, skipRenderIfSame = false) {
+        const changed = (currentSideTab !== tabName);
         currentSideTab = tabName;
-        localStorage.setItem(ACTIVE_TAB_KEY, tabName);
+        if (changed) {
+            try { localStorage.setItem(ACTIVE_TAB_KEY, tabName); } catch (_) {}
+        }
 
         const tabEvents = document.getElementById('tabBtnEvents');
         const tabMemo = document.getElementById('tabBtnMemo');
@@ -2813,7 +2855,9 @@
             if (paneMemo) paneMemo.classList.add('d-none');
             if (memoToolsGroup) memoToolsGroup.classList.add('d-none');
             if (collapsedTitle) collapsedTitle.textContent = '當日事件';
-            renderSideEventsList();
+            if (!skipRenderIfSame || changed) {
+                renderSideEventsList();
+            }
         } else {
             if (tabMemo) tabMemo.classList.add('active');
             if (tabEvents) tabEvents.classList.remove('active');
@@ -2850,7 +2894,7 @@
 
     function formatMemoTextWithLinks(text) {
         if (!text || !text.trim()) {
-            return '<span class="text-muted fw-bold opacity-50">暫無記事內容...點擊上方切換為編輯模式即可輸入。</span>';
+            return '<span class="text-muted fw-semibold">暫無記事內容...點擊上方切換為編輯模式即可輸入。</span>';
         }
         const escaped = escapeHtml(text);
         const urlPattern = /(https?:\/\/[^\s<]+[^<.,:;"')\]\s])/g;
@@ -3153,13 +3197,6 @@
         document.body.className = themeName === 'theme-default' ? '' : themeName;
         document.documentElement.setAttribute('data-bs-theme', themeName === 'theme-dark' ? 'dark' : 'light');
         localStorage.setItem(THEME_KEY, themeName);
-        
-        const darkModeBtn = document.getElementById('darkModeBtn');
-        if(themeName === 'theme-dark') {
-            darkModeBtn.innerHTML = '<i class="bi bi-sun"></i>';
-        } else {
-            darkModeBtn.innerHTML = '<i class="bi bi-moon"></i>';
-        }
     }
 
     function updateLunarButtonState() {
@@ -3214,6 +3251,20 @@
 
         if (holidayInfo) {
             holidayBox.classList.remove('d-none');
+            holidayBox.dataset.eventId = holidayInfo.id;
+            holidayBox.onpointerdown = (e) => {
+                if (e.button === 0 && (e.ctrlKey || e.metaKey) && !e.target.closest('button')) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    openModalForEdit(holidayInfo.id);
+                }
+            };
+            holidayBox.ondblclick = (e) => {
+                if (!e.target.closest('button')) {
+                    e.stopPropagation();
+                    openModalForEdit(holidayInfo.id);
+                }
+            };
             const iconSpan = holidayInfo.icon ? `<span class="me-1">${holidayInfo.icon}</span>` : '';
             holidayText.innerHTML = `
                 <div class="d-flex align-items-center justify-content-between">
@@ -3230,7 +3281,7 @@
                         </div>
                     </div>
                 </div>
-                ${holidayInfo.isLongWeekend ? `<div class="mt-1 small fw-bold opacity-85"><i class="bi bi-calendar2-range me-1"></i>連假進度：第 ${holidayInfo.dayIndex} 天 / 共 ${holidayInfo.totalDays} 天（${holidayInfo.start} ~ ${holidayInfo.end}）</div>` : ''}
+                ${holidayInfo.isLongWeekend ? `<div class="mt-1 small fw-semibold"><i class="bi bi-calendar2-range me-1"></i>連假進度：第 ${holidayInfo.dayIndex} 天 / 共 ${holidayInfo.totalDays} 天（${holidayInfo.start} ~ ${holidayInfo.end}）</div>` : ''}
             `;
         } else {
             holidayBox.classList.add('d-none');
@@ -3276,14 +3327,14 @@
             listContainer.innerHTML = !holidayInfo ? `
                 <div class="text-center py-5">
                     <i class="bi bi-calendar-check opacity-25" style="font-size: 3rem;"></i>
-                    <p class="text-muted fw-bold mt-2 mb-3" style="font-size: 0.95rem;">本日尚無排定行程</p>
+                    <p class="text-muted fw-semibold mt-2 mb-3" style="font-size: 0.95rem;">本日尚無排定行程</p>
                     <button class="btn btn-primary-custom btn-sm" onclick="openModalForNew('${selectedDateStr}')">
                         <i class="bi bi-plus-circle"></i> 新增當日行程
                     </button>
                 </div>
             ` : `
                 <div class="text-center py-4">
-                    <p class="text-muted fw-bold m-0 opacity-75" style="font-size: 0.92rem;">本日除連假外無其他排定行程</p>
+                    <p class="text-muted fw-semibold m-0" style="font-size: 0.92rem;">本日除連假外無其他排定行程</p>
                 </div>
             `;
             return;
@@ -3292,8 +3343,23 @@
         const frag = document.createDocumentFragment();
         dayEvents.forEach(evt => {
             const card = document.createElement('div');
-            card.className = 'side-event-card';
+            card.className = 'side-event-card' + (evt.isHighlighted ? ' highlight-card' : '');
+            card.dataset.eventId = evt.id;
+            card.title = '連按兩下或 Ctrl + 左鍵立即編輯';
             card.style.borderLeftColor = evt.color || 'var(--primary-color)';
+            card.onpointerdown = (e) => {
+                if (e.button === 0 && (e.ctrlKey || e.metaKey) && !e.target.closest('button')) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    openModalForEdit(evt.id);
+                }
+            };
+            card.ondblclick = (e) => {
+                if (!e.target.closest('button')) {
+                    e.stopPropagation();
+                    openModalForEdit(evt.id);
+                }
+            };
 
             const isMultiDay = evt.end && evt.end !== evt.start;
             const rangeStr = isMultiDay ? `${evt.start} ~ ${evt.end}` : evt.start;
@@ -3310,6 +3376,7 @@
             card.innerHTML = `
                 <div class="d-flex justify-content-between align-items-start gap-2">
                     <div class="side-event-title">${iconHtml}${escapeHtml(evt.text || '')}</div>
+                    ${evt.isHighlighted ? '<span class="badge bg-warning text-dark flex-shrink-0" style="font-size: 0.72rem;" title="重點柔光標記">✨ 重點</span>' : ''}
                 </div>
                 <div class="side-event-meta">
                     <span><i class="bi bi-clock me-1"></i>${rangeStr}</span>
@@ -3404,25 +3471,24 @@
         const memo = document.getElementById('sideMemoArea').value;
         await dbSet(MEMO_KEY, memo);
         document.getElementById('sideMemoPreview').innerHTML = formatMemoTextWithLinks(memo);
-        const status = document.getElementById('saveStatus');
-        status.textContent = "SAVING...";
-        setTimeout(() => status.textContent = "AUTO-SAVE", 500);
     }
 
     function generateId() { return Date.now().toString(36) + Math.random().toString(36).substring(2, 7); }
 
+    /* WCAG 2.1 相對亮度演算法，確保任何行程背景色上的文字都清晰好讀 */
     const contrastColorCache = Object.create(null);
     function getContrastTextColor(hexcolor) {
-        if (!hexcolor) return '#09090b'; 
+        if (!hexcolor) return '#0f172a'; 
         if (contrastColorCache[hexcolor]) return contrastColorCache[hexcolor];
         let clean = hexcolor.trim().replace("#", "");
         if (clean.length === 3) clean = clean[0] + clean[0] + clean[1] + clean[1] + clean[2] + clean[2];
-        if (clean.length !== 6) return '#09090b';
-        const r = parseInt(clean.substr(0,2),16);
-        const g = parseInt(clean.substr(2,2),16);
-        const b = parseInt(clean.substr(4,2),16);
-        const yiq = ((r*299) + (g*587) + (b*114)) / 1000;
-        const res = (yiq >= 155) ? '#09090b' : '#ffffff';
+        if (clean.length !== 6) return '#0f172a';
+        const r = parseInt(clean.substr(0,2), 16) / 255;
+        const g = parseInt(clean.substr(2,2), 16) / 255;
+        const b = parseInt(clean.substr(4,2), 16) / 255;
+        const toLinear = c => (c <= 0.03928) ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+        const lum = 0.2126 * toLinear(r) + 0.7152 * toLinear(g) + 0.0722 * toLinear(b);
+        const res = (lum > 0.36) ? '#0f172a' : '#ffffff';
         contrastColorCache[hexcolor] = res;
         return res;
     }
@@ -3433,18 +3499,43 @@
         return div.innerHTML;
     }
 
-    function selectDate(dateString, shouldSwitchTab = true) {
+    function focusSideEventCard(eventId) {
+        if (!eventId) return;
+        const card = document.querySelector(`.side-event-card[data-event-id="${eventId}"]`);
+        if (card) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            card.classList.remove('pulse-focus');
+            void card.offsetWidth;
+            card.classList.add('pulse-focus');
+        }
+    }
+
+    function selectDate(dateString, shouldSwitchTab = true, focusEventId = null) {
+        const isSameDate = (selectedDateStr === dateString);
         selectedDateStr = dateString;
         
         const prevSelected = document.querySelector('.day-cell.selected-day');
-        if (prevSelected) prevSelected.classList.remove('selected-day');
+        if (prevSelected && prevSelected.getAttribute('data-date') !== dateString) {
+            prevSelected.classList.remove('selected-day');
+        }
         
         const targetCell = document.querySelector(`.day-cell[data-date="${dateString}"]`);
-        if (targetCell) targetCell.classList.add('selected-day');
+        if (targetCell && !targetCell.classList.contains('selected-day')) {
+            targetCell.classList.add('selected-day');
+        }
 
         if (shouldSwitchTab) {
-            switchSideTab('events');
-        } else {
+            const alreadyOnEvents = (currentSideTab === 'events');
+            if (isSameDate && alreadyOnEvents) {
+                focusSideEventCard(focusEventId);
+                return;
+            }
+            switchSideTab('events', isSameDate);
+            if (!isSameDate && alreadyOnEvents) {
+                renderSideEventsList();
+            }
+            focusSideEventCard(focusEventId);
+        } else if (!isSameDate) {
             renderSideEventsList();
         }
     }
@@ -3484,7 +3575,7 @@
             
             const midLunar = getLunarInfo(year, month, 15);
             const lunarYearStr = (showLunar && midLunar) ? `${midLunar.gzYear}(${midLunar.shengXiao})年` : '';
-            document.getElementById('monthYearDisplay').innerHTML = `${year} 年 ${monthNames[month]} ${lunarYearStr ? `<span class="fs-6 fw-bold ms-1 text-primary d-none d-sm-inline">(${lunarYearStr})</span>` : ''}`;
+            document.getElementById('monthYearDisplay').innerHTML = `${year} 年 ${monthNames[month]} ${lunarYearStr ? `<span class="fs-6 fw-semibold ms-1 text-primary d-none d-sm-inline">(${lunarYearStr})</span>` : ''}`;
             
             const rawFirstDay = new Date(year, month, 1).getDay(); 
             const firstDayOfMonth = rawFirstDay === 0 ? 6 : rawFirstDay - 1; 
@@ -3580,8 +3671,18 @@
                 dateNum.textContent = cDay;
                 dateNum.title = '點擊或按 Alt+F 設定/啟用此日日本花火動畫';
                 
+                dateNum.onpointerdown = (e) => {
+                    if (e.button !== 0) return;
+                    e.stopPropagation();
+                    if (e.ctrlKey || e.metaKey) {
+                        e.preventDefault();
+                        selectDate(dateString, false);
+                        openModalForNew(dateString);
+                    }
+                };
                 dateNum.onclick = (e) => {
                     e.stopPropagation();
+                    if (e.ctrlKey || e.metaKey) return;
                     selectDate(dateString, false);
                     promptFireworkOption(dateString);
                 };
@@ -3621,10 +3722,18 @@
                     
                     streakBanner.innerHTML = `${iconSpan}${nameSpan}${countSpan}`;
 
-                    streakBanner.onclick = (e) => {
+                    streakBanner.onpointerdown = (e) => {
+                        if (e.button !== 0) return;
                         e.stopPropagation();
+                        if (e.ctrlKey || e.metaKey) {
+                            e.preventDefault();
+                            selectDate(dateString, false);
+                            openModalForEdit(holidayInfo.id);
+                            return;
+                        }
                         selectDate(dateString, true);
                     };
+                    streakBanner.onclick = (e) => e.stopPropagation();
                     streakBanner.ondblclick = (e) => {
                         e.stopPropagation();
                         selectDate(dateString, false);
@@ -3680,12 +3789,20 @@
                         chip.innerHTML = `<div class="event-line">${iconHtml}<span class="line-text">${firstLineSafe}</span></div>`;
                     }
 
-                    chip.title = evt.text;
+                    chip.title = evt.text + '\n（Ctrl + 左鍵或雙擊即可編輯）';
                     
-                    chip.onclick = (e) => { 
-                        e.stopPropagation(); 
-                        selectDate(dateString, true);
+                    chip.onpointerdown = (e) => {
+                        if (e.button !== 0) return;
+                        e.stopPropagation();
+                        if (e.ctrlKey || e.metaKey) {
+                            e.preventDefault();
+                            selectDate(dateString, false);
+                            openModalForEdit(evt.id);
+                            return;
+                        }
+                        selectDate(dateString, true, evt.id);
                     };
+                    chip.onclick = (e) => e.stopPropagation();
 
                     chip.ondblclick = (e) => {
                         e.stopPropagation();
@@ -3698,7 +3815,16 @@
 
                 cell.appendChild(eventsWrapper);
                 
-                cell.onclick = () => selectDate(dateString, true);
+                cell.onpointerdown = (e) => {
+                    if (e.button !== 0) return;
+                    if (e.ctrlKey || e.metaKey) {
+                        e.preventDefault();
+                        selectDate(dateString, false);
+                        openModalForNew(dateString);
+                        return;
+                    }
+                    selectDate(dateString, true);
+                };
                 cell.ondblclick = () => openModalForNew(dateString);
 
                 return cell;
@@ -3737,9 +3863,9 @@
         document.getElementById('highlightCheckbox').checked = false; 
         
         document.getElementById('colorBlue').checked = true;
-        document.getElementById('customColorLabel').style.setProperty('--base-color', '#6366f1');
-        document.getElementById('colorCustomRadio').value = '#6366f1';
-        document.getElementById('nativeColorInput').value = '#6366f1';
+        document.getElementById('customColorLabel').style.setProperty('--base-color', '#4f46e5');
+        document.getElementById('colorCustomRadio').value = '#4f46e5';
+        document.getElementById('nativeColorInput').value = '#4f46e5';
 
         document.getElementById('customIconInput').value = '';
         document.getElementById('iconCustomLabel').textContent = '➕';
@@ -3772,7 +3898,7 @@
         if (matchedRadio) {
             matchedRadio.checked = true;
         } else {
-            const customColor = evt.color || '#6366f1';
+            const customColor = evt.color || '#4f46e5';
             document.getElementById('nativeColorInput').value = customColor;
             document.getElementById('customColorLabel').style.setProperty('--base-color', customColor);
             document.getElementById('colorCustomRadio').value = customColor;
@@ -3808,12 +3934,10 @@
         let memoDebounceTimer;
         document.getElementById('sideMemoArea').oninput = () => {
             clearTimeout(memoDebounceTimer);
-            document.getElementById('saveStatus').textContent = "TYPING...";
             memoDebounceTimer = setTimeout(() => saveMemoToDB(), 800);
         };
 
         document.getElementById('themeSelector').onchange = (e) => applyTheme(e.target.value);
-        document.getElementById('darkModeBtn').onclick = toggleDarkMode;
         document.getElementById('lunarToggleBtn').onclick = toggleLunarDisplay;
 
         const customInput = document.getElementById('customIconInput');
@@ -3865,6 +3989,27 @@
             resizeDebounce = setTimeout(initFireworksAnimation, 200);
         });
 
+        /* 彈窗開啟後自動聚焦內容輸入框，Ctrl+左鍵後即可直接輸入 */
+        document.getElementById('noteModal').addEventListener('shown.bs.modal', () => {
+            const ta = document.getElementById('noteTextarea');
+            if (ta) {
+                ta.focus();
+                ta.setSelectionRange(ta.value.length, ta.value.length);
+            }
+        });
+
+        /* 追蹤 Ctrl / Cmd 鍵狀態，提供即時游標視覺提示 */
+        const setCtrlState = (pressed) => {
+            document.body.classList.toggle('ctrl-key-pressed', pressed);
+        };
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Control' || e.key === 'Meta') setCtrlState(true);
+        });
+        document.addEventListener('keyup', (e) => {
+            if (e.key === 'Control' || e.key === 'Meta') setCtrlState(false);
+        });
+        window.addEventListener('blur', () => setCtrlState(false));
+
         /* 全局鍵盤快捷鍵系統 */
         document.addEventListener('keydown', (e) => {
             const activeTag = document.activeElement ? document.activeElement.tagName.toLowerCase() : '';
@@ -3914,7 +4059,7 @@
                 return;
             }
 
-            if (isCtrlOrCmd && (keyLower === 'm' || e.code === 'KeyM')) {
+            if (isCtrlOrCmd && (e.key === ' ' || e.code === 'Space')) {
                 e.preventDefault();
                 applyMemoCollapseState(!isMemoCollapsed);
                 return;
@@ -3951,12 +4096,6 @@
                 return;
             }
 
-            if (e.altKey && keyLower === 'j') {
-                e.preventDefault();
-                toggleDarkMode();
-                return;
-            }
-
             if (e.key === 'F2') {
                 e.preventDefault();
                 promptEditTitle();
@@ -3964,12 +4103,6 @@
             }
 
             if (isEditable) return;
-
-            if (e.key === ' ' || e.code === 'Space') {
-                e.preventDefault();
-                openModalForNew(selectedDateStr);
-                return;
-            }
 
             if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
                 e.preventDefault();
@@ -4172,7 +4305,7 @@
             if (events.length === 0) return swalWithBootstrapButtons.fire({ icon: 'info', title: '提示', text: '沒有紀錄可刪除。', confirmButtonText: '了解' });
             swalWithBootstrapButtons.fire({
                 title: '<span class="text-danger">刪除舊紀錄</span>',
-                html: '<p class="text-muted fw-bold">選擇日期，將清除<br><b class="text-danger">該日期前</b>的所有行程。</p><input type="text" id="cutoffDateInput" class="form-control text-center mx-auto bg-white fw-bold text-dark" style="max-width: 200px; cursor: pointer;" readonly placeholder="選擇日期">',
+                html: '<p class="text-muted fw-semibold">選擇日期，將清除<br><b class="text-danger">該日期前</b>的所有行程。</p><input type="text" id="cutoffDateInput" class="form-control text-center mx-auto bg-white fw-semibold text-dark" style="max-width: 200px; cursor: pointer;" readonly placeholder="選擇日期">',
                 icon: 'warning', showCancelButton: true, confirmButtonText: '確定清除', cancelButtonText: '取消', reverseButtons: true,
                 customClass: { confirmButton: 'btn btn-danger', cancelButton: 'btn btn-secondary' },
                 didOpen: () => { flatpickr("#cutoffDateInput", { locale: "zh_tw", dateFormat: "Y-m-d", defaultDate: new Date() }); },
@@ -4200,13 +4333,13 @@
             }
             swalWithBootstrapButtons.fire({
                 title: '<span class="text-warning">⚠️</span> 嚴重警告',
-                html: '<span class="fw-bold">確定要清除「所有」行事曆資料嗎？</span><br><br><b class="text-danger fs-5">此動作無法復原！</b>',
+                html: '<span class="fw-semibold">確定要清除「所有」行事曆資料嗎？</span><br><br><b class="text-danger fs-5">此動作無法復原！</b>',
                 showCancelButton: true, confirmButtonText: '<i class="bi bi-trash3"></i> 清空全部', cancelButtonText: '取消',
                 customClass: { confirmButton: 'btn btn-danger', cancelButton: 'btn btn-secondary' }, reverseButtons: true
             }).then((result) => {
                 if (result.isConfirmed) {
                     swalWithBootstrapButtons.fire({
-                        title: '<span class="text-danger">❌</span> 最後確認', html: '<span class="text-muted fw-bold">資料一旦刪除就找不回來囉！確定嗎？</span>',
+                        title: '<span class="text-danger">❌</span> 最後確認', html: '<span class="text-muted fw-semibold">資料一旦刪除就找不回來囉！確定嗎？</span>',
                         showCancelButton: true, confirmButtonText: '非常確定', cancelButtonText: '取消',
                         customClass: { confirmButton: 'btn btn-danger', cancelButton: 'btn btn-secondary' }, reverseButtons: true
                     }).then(async (finalResult) => {
