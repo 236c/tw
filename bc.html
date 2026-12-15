@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>商務行事曆</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
@@ -17,6 +20,8 @@
     <style>
         /* ================= 佈景主題定義 ================= */
         :root {
+            --bs-font-sans-serif: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", "Source Han Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --bs-body-font-family: var(--bs-font-sans-serif);
             --bg-body: #eef2f6;
             --bg-surface: #fbfcfe;
             --bg-header: #e6ecf3;
@@ -301,7 +306,7 @@
 
         body {
             background-color: var(--bg-body);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+            font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", "Source Han Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             color: var(--text-main);
             letter-spacing: 0.015em;
             -webkit-font-smoothing: antialiased;
@@ -1644,7 +1649,7 @@
                     </button>
                 </div>
                 
-                <button class="btn btn-custom-outline btn-sm py-0 px-2 fw-semibold" id="memoCollapseBtn" title="收合成一條線 (快捷鍵: Ctrl+空白鍵)" style="font-size: 0.85rem; height: 28px;">
+                <button class="btn btn-custom-outline btn-sm py-0 px-2 fw-semibold" id="memoCollapseBtn" title="收合成一條線 (快捷鍵: Ctrl+空白鍵 或 Alt+M)" style="font-size: 0.85rem; height: 28px;">
                     <i class="bi bi-chevron-bar-right"></i>
                 </button>
             </div>
@@ -1682,7 +1687,7 @@
         </div>
 
         <!-- 收合條 -->
-        <div class="memo-collapsed-bar" id="memoCollapsedBar" title="點擊展開 (快捷鍵: Ctrl+空白鍵)">
+        <div class="memo-collapsed-bar" id="memoCollapsedBar" title="點擊展開 (快捷鍵: Ctrl+空白鍵 或 Alt+M)">
             <i class="bi bi-layout-sidebar-inset-reverse text-primary fs-5"></i>
             <span class="collapsed-title" id="collapsedTitle">當日事件</span>
             <i class="bi bi-chevron-bar-left text-muted mt-auto mb-2" style="font-size: 1.1rem;"></i>
@@ -1826,7 +1831,7 @@
                         <div class="shortcut-item"><span>設定日曆花火</span><span><kbd>Alt + F</kbd> 或點選日期數字</span></div>
                         <div class="shortcut-item"><span>切換至 當日事件</span><span><kbd>Alt + 1</kbd></span></div>
                         <div class="shortcut-item"><span>切換至 記事本</span><span><kbd>Alt + 2</kbd></span></div>
-                        <div class="shortcut-item"><span>收合 / 展開側面板</span><span><kbd>Ctrl + 空白鍵</kbd></span></div>
+                        <div class="shortcut-item"><span>收合 / 展開側面板</span><span><kbd>Ctrl + 空白鍵</kbd> 或 <kbd>Alt + M</kbd></span></div>
                         <div class="shortcut-item"><span>自訂行事曆名稱</span><span><kbd>F2</kbd></span></div>
                         <div class="shortcut-item"><span>開啟此說明視窗</span><span><kbd>F1</kbd> 或 <kbd>?</kbd></span></div>
                     </div>
@@ -4057,7 +4062,7 @@
                 return;
             }
 
-            if (isCtrlOrCmd && (e.key === ' ' || e.code === 'Space')) {
+            if ((isCtrlOrCmd && (e.key === ' ' || e.code === 'Space')) || (e.altKey && (keyLower === 'm' || e.code === 'KeyM'))) {
                 e.preventDefault();
                 applyMemoCollapseState(!isMemoCollapsed);
                 return;
